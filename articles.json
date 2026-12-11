@@ -1,10 +1,227 @@
 [
   {
+    "source": "Reuters",
+    "title": "UK probes passport data breach after flaws expose Harry and Meghan records - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+    "date": "2026-12-11T10:14:15.000Z",
+    "summary": "UK probes passport data breach after flaws expose Harry and Meghan records  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Microsoft issues emergency fix for critical flaw under active attack - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
+    "date": "2026-12-11T09:29:07.000Z",
+    "summary": "Microsoft issues emergency fix for critical flaw under active attack  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "OpenAI sets up first mainland China subsidiary - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+    "date": "2026-12-11T09:27:03.000Z",
+    "summary": "OpenAI sets up first mainland China subsidiary  Reuters"
+  },
+  {
+    "source": "EY",
+    "title": "Operations Transformation Analyst Job Details - EY careers",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXl1OE1GQ01Yb3FCelc5T3NlcnM0d1dSOVJYbnd1RWw5alplbFZLSmRaT1JvUFNXOUEzdXJLdEJNeldDdDZRNDA2Q20yQ0c1cW55MDJaejZmYWQ5bnlCNzlNOEt3Wk1NUU1jMUR2MTNzd3VxRjhtQVkxcjhqZUN5Y0ZhaWJIVVRzRzRUWmlHeGNQVGhhYkltN2tB?oc=5",
+    "date": "2026-12-11T09:15:31.000Z",
+    "summary": "Operations Transformation Analyst Job Details  EY careers"
+  },
+  {
+    "source": "Gartner",
+    "title": "Senior Planner, Exhibit Operations Product in Irving, Texas, United States of America - Gartner Careers",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdEVNSjc0M0Z0OG43Z090Snh2dWdPYzkxdjBoSmRXYS1sWV9JQUZFSnc2Q2FyZnhQTENkNkcxX29tTDBFMTBsOGZGUElmV2tnWWNQRkdsZEtIOVBmdml4eUhzYklwbHF2Vy1qWUJMME5JZFNVYUtqelF2NGVLUnpnRzFGZURYa0E4RWM0?oc=5",
+    "date": "2026-12-11T08:58:14.000Z",
+    "summary": "Senior Planner, Exhibit Operations Product in Irving, Texas, United States of America  Gartner Careers"
+  },
+  {
+    "source": "Gartner",
+    "title": "Client Success Associate in Fort Myers, Florida, United States of America - Gartner Careers",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vNWJEcnozaXViY29tMDZycXMyV2JoQTZlZzA3NHpwZTJWRFRVRGRaUjhKUjJ1TURqRUVyOHdNYXQtNGxxOWFBTU1mandVZUE4cHdKSU04SjNjakNXMk45THR3aW13ZnhESjBrVzduYW9ZLVZj?oc=5",
+    "date": "2026-12-11T08:58:14.000Z",
+    "summary": "Client Success Associate in Fort Myers, Florida, United States of America  Gartner Careers"
+  },
+  {
+    "source": "Gartner",
+    "title": "ERM Risk Manager in Gurgaon, Haryāna, India - Gartner Careers",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BeGFfWmFzaDMzb3BSWmtYd0hhdHNMUVB6bXl1Q1hvMXVEcFpHbjY1OU9vNUJmS25Oc1V5QWYwY1V3QktyZFh6VGRuQWp5M25NaXhyeEkzdEVic2NXb0hqWmZoeXdxaU5BLXc?oc=5",
+    "date": "2026-12-11T08:58:12.000Z",
+    "summary": "ERM Risk Manager in Gurgaon, Haryāna, India  Gartner Careers"
+  },
+  {
+    "source": "Gartner",
+    "title": "Principal Engineer - Product & Platform in Gurgaon, Haryāna, India - Gartner Careers",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZll4Ylc3a3JWdFE0TEx4Nzl2VXA4SnFQZGxGSXQ2WUphaHctUzZjbnNMM0Y4NGpuQzNKZ0dnWkstZndUbkk4cl9tQmhZcmxJei01cjFlSVZVbDhXZ1VEV2RTUlRVbTVtREM5SllfY2I5cF9COE8wWXppN3B0OGlMZXRYVQ?oc=5",
+    "date": "2026-12-11T08:58:12.000Z",
+    "summary": "Principal Engineer - Product & Platform in Gurgaon, Haryāna, India  Gartner Careers"
+  },
+  {
+    "source": "Bain",
+    "title": "Oil & Gas Investor Perspectives 2026: Beyond the Windfall - Bain & Company",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WN3NSaXYtMDJUcDNHZ3VLZWtUbGNEZVFjVTl2VWFEYlJyTWRQejlPNXVfV04yZk1CdExiOGtBV2VMOWdLM0pkUVg1YnhrSGpZVzFBWnNRUW1iQmZxcl9mTzd0b29oVmNiM0liMUoydFRVaWhIQWVRSw?oc=5",
+    "date": "2026-12-11T08:26:15.000Z",
+    "summary": "Oil & Gas Investor Perspectives 2026: Beyond the Windfall  Bain & Company"
+  },
+  {
+    "source": "Reuters",
+    "title": "EXCLUSIVE: US warns China's expanding arsenal poses 'evolving challenge' to stability - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTklJTGlSV1VQVjNxalY3eFZjcE1tbENNbnA4MVdNcGxhUFlpU3FiMzdfMUFISTZYakJWcDMzN1hucXdMOE81aFVGbTNjWjYzVXI4SGY3bVQzNGtGa3JFc3FVVTlCaWRrcjVGTWZhTmhTWVBBa3dnbGxuaF9FeEhENF9PMFBjbmFlVVRQMzctMmRDYnpJTUhPaHV1bjVuRktHS3YtNVBRYS05UVNnSENjbkc0bDRoSVM0aWN3Z2VCY25UYmNoYzZ1WFJrcw?oc=5",
+    "date": "2026-12-11T08:23:45.000Z",
+    "summary": "EXCLUSIVE: US warns China's expanding arsenal poses 'evolving challenge' to stability  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Germany in talks to deploy anti-ballistic radars on NATO's eastern flank, source says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON0VSX2Z3QWxYR2JOWkJ6aGx4NXBkaEFOQ0ZuSHpRN3Y2aE43eE55WHh0WGVucFFyYTVIem5VV2o4YjBscS1IZjBmdUl1cEh1N2ZUclZrMmdzbWQwTGdxNjFrNzRXMjFjbDc1Ul9OZkFUd01OWXcyVkhodmFnN2xKVElWWmdnbWw5dWpzd19OTDFGN2x1Y0djUlFtcGU5bDBWMVBLTDJrZkJmeWZFZGUxRGhNbjhWYUJsV2x4UGZBZTVPT3YzMk8wM2R3VENjYlNvWXVN?oc=5",
+    "date": "2026-12-11T08:09:28.000Z",
+    "summary": "Germany in talks to deploy anti-ballistic radars on NATO's eastern flank, source says  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMkdnWklXTzVSTXV0M2JocVNBV0lZVHVuNlpYMVNNQ0hlczdHMmlDYmRTZXNPWWVpTF9sSzBxdUdtUHdQSm0zRUJHWUl5eXY5Q1JxMnRFamRrWGhCQkhRckFKQVA3U3VvZENRSGRmUWRBck5GdzcxaXRGeUhjdDRqdVg3cEZUNEJubmxmb0RGYkxReTFLV3NJYVIxbjBDUndHak1vNGhUQlRBMzRtdnVrZmthZUhYY1Q4NXJxTg?oc=5",
+    "date": "2026-12-11T07:36:35.000Z",
+    "summary": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings  Reuters"
+  },
+  {
+    "source": "EY",
+    "title": "Senior Manager - Aerospace/Aviation MRO Job Details - EY careers",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHNiRWZ3dkl2RUdBcDd1QVc5NzlKek9FUm1wLVNGWFo4ZXNnbS1UVXpsTG5mZXRrTU9RdGJpU0tRN2ZuWmNpa1B4S2xONXljMVR0bUNEcVZ5eVVJeHc1N2ZsdEJkVDU0SFNHa0FHeTRKM01XcnEtVjJPQ1hBTDRLN1hSUW84UTZVbW9zQmxjMnBuYjhwOEpTT24xUDdVQU0?oc=5",
+    "date": "2026-12-11T07:32:08.000Z",
+    "summary": "Senior Manager - Aerospace/Aviation MRO Job Details  EY careers"
+  },
+  {
+    "source": "Reuters",
+    "title": "South Africa offers US minerals deal, LNG buys to reset ties, FT reports - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanBiNGtiUGcwdU1rUlJ0aS1RVGpkbHotN0NIb1NCcS1xTk1OeHpXWkxaYUJNRG53ejZuUEFld1dCbk9Dek9HcjJYVjh3YlAtRkxQMERlVGdHQ28yRDZYLS1lb2ZwVmZrMVZNbW1DQzNhWm5lUjRMblZjRDJxeHZaVU5LeWFWTTlXX0o3OEo4OExHYm9EMTl1V1MtV1BzbmdMTEpwblNHRExHdjBiMTR3dTh5ZWJkNHNWWGNz?oc=5",
+    "date": "2026-12-11T06:28:42.000Z",
+    "summary": "South Africa offers US minerals deal, LNG buys to reset ties, FT reports  Reuters"
+  },
+  {
+    "source": "EY",
+    "title": "Mid-Year Economic and Fiscal Outlook 2026: Analysis and insights - EY",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUF9TTWpETE42cDNpMVk3cVNZUGJ3ZXVrNjhvY3FuQzk0SDA4b2d1YmxpU0haeXc0cHAyLXJkWTdRdjJuTC1ubldPcFdjUzU3Rks0QVdhVzRJbE82Z3BjMHBWM0l5NU9iM1U4MkEwNHpUTm12OURIOHlJckx0RUcyRmNYRFFjc0Y5YzNRcGxmcXBrRFdDRnRKU0hBZ0gzSDZyWkw1YlotUlR0eU0?oc=5",
+    "date": "2026-12-11T06:00:25.000Z",
+    "summary": "Mid-Year Economic and Fiscal Outlook 2026: Analysis and insights  EY"
+  },
+  {
+    "source": "Gartner",
+    "title": "Executive Partner - Advisory to Chief Marketing Executives (Remote) - Gartner Careers",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUQzZHNCTVB3UmdtU05EVnJ5SzVzMGRFX0xGd3VrMzVxNUhMSmp6dlVGZXRoVV9zcHRubHg1ZHFoUXByRFFveHZFVUI2RGMxQnVhSVdmRXZHWEJVNmM2THNxcFY2d1kwOXlzeUhRWGRqMjRObmlId0ltOG9JMVRLdFVBUGhWZC1FVWYzbmZMckw3ZXB1UGdBRWZyR3ZTd09NX0pQaTlNeG4?oc=5",
+    "date": "2026-12-11T05:28:28.000Z",
+    "summary": "Executive Partner - Advisory to Chief Marketing Executives (Remote)  Gartner Careers"
+  },
+  {
+    "source": "Gartner",
+    "title": "Executive Partner - Advisor to Chief Sales/Revenue Officers (REMOTE) - Gartner Careers",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQel8zOTdVdjVhYUs2SXR6VDZvSUVLVXB6VUhTYkxjX1lpMkJMc0VqbVJvcURYdVh3RFNpZDdjcFV5TER1YkF4YjhOZmJCMDBYbmlZS0IzT0s0VHZtdGowOTI1V3dDcUJRNEpfZTFfSjMtNGRweVZRTTlBb1lNMFRKcW0zbUhUXzVoVVhON2w3czRvY2hLcDNUMFRhTmU0eXBaeUpiVmM0dDN4dw?oc=5",
+    "date": "2026-12-11T05:28:28.000Z",
+    "summary": "Executive Partner - Advisor to Chief Sales/Revenue Officers (REMOTE)  Gartner Careers"
+  },
+  {
+    "source": "Reuters",
+    "title": "Texas power demand could triple over next 8 years on data center boom, grid operator says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
+    "date": "2026-12-11T04:17:37.000Z",
+    "summary": "Texas power demand could triple over next 8 years on data center boom, grid operator says  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+    "date": "2026-12-11T00:32:15.000Z",
+    "summary": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Costco tops quarterly estimates on resilient demand heading into holidays - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnhDSF93VUllRkViRnhLbExEMEYtVDBuaWtUZW5VT2hnMXBFWEZGY3hrNzBLOENhU1RsWVdpY3lQSmZ0SnpZWTZxLURNNHBZTDhhOUF4cVV6VURDYi0zVTNGcEZZZ0tpeFZGcnQwREtEU0RsVmxPV2k2ZzZXeF9CelVRYmFtVEtlSW83WFBvSV92eDhuVm1xWG5OcUVfRk9yRFVoa1RYUzFHODhPOUk4?oc=5",
+    "date": "2026-12-11T00:17:26.000Z",
+    "summary": "Costco tops quarterly estimates on resilient demand heading into holidays  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "UK signs £3.85 billion contract with BAE to maintain Typhoons - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVG9hNWR4SmdjQmdnZUl3b1NQS2Itdi1KekxKd0xmMVlxX0dOajN0YTVmYjlVZFYzOEJpUXRMWlgzdldMSFFodFVwd19uenRYeUdORVZMaUhZN0g1b0pscnNBcTFFeTJmRURFXzAzdWEyOW55NUgxeXllNnVwTThjUGJSUFF0cVMySVZkUnlESHpZSnV4blB6dlplODF1TWpuaFpIOFNUNUVhVlBIXy1lc0U0VzVORENISkdB?oc=5",
+    "date": "2026-12-11T00:06:34.000Z",
+    "summary": "UK signs £3.85 billion contract with BAE to maintain Typhoons  Reuters"
+  },
+  {
+    "source": "McKinsey",
+    "title": "The more AI can do, the more purpose matters",
+    "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+    "date": "2026-12-11T00:00:00.000Z",
+    "summary": "AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more about judgment, purpose helps employees make choices aligned with the organization’s goals."
+  },
+  {
+    "source": "Reuters",
+    "title": "Canada pitches stretched version of Airbus A220 jet, as key customer conserves cash - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2pLdXBvNnFLYVNEbmFQZDZCbDg4eks0a09iaFZXejFoTmNUSEI5TmkwMFhEeFhmTEZWTncyYmRoWjBDN1JXeEpqRmltTHkxcjZ4bUczeFBQcHlKS0YyRE50WDJrZ3hrM1p6aHpPbTdDTWJUNDV3N1F3Z2FJRTU4emR2Y0pZUDJBTGRNTXpkY01XVVh3ZllidXZrUENYN0VFWVdfNUJWMm1FRHFkX2k1NmVXSUtGLU5wbERnWklSWQ?oc=5",
+    "date": "2026-12-10T23:47:00.000Z",
+    "summary": "Canada pitches stretched version of Airbus A220 jet, as key customer conserves cash  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Principal Financial outage disrupts retirement plan access at several companies - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUVXbS1sZHBkdHYxdVR2blAzb0Rsb1Y0RTN2c2lnQ1VSUzdCRGE3d1NiOHAyQi1zS2g2UlJHTzNiYWV3Rkc4SjRFTFZXM25lVnMwR2lqQkJINDRCZHhSQTYyQ003aUdHcVZKR2pzejgwc0s5SzFNTmM4Zk1aVDJiZUk1dDRrSTZsb0V1emFRVVBNREpyZm1PQ3hKaHJlSDNFUFYzYVRFVXdaeFZjS1J0VmVIN094QWRGdU5qNFhn?oc=5",
+    "date": "2026-12-10T23:20:59.000Z",
+    "summary": "Principal Financial outage disrupts retirement plan access at several companies  Reuters"
+  },
+  {
     "source": "Semrush",
     "title": "5 ways to increase your website authority",
     "link": "https://www.semrush.com/blog/how-to-build-website-authority/",
     "date": "2026-12-10T22:35:00.000Z",
     "summary": "Increase authority + relevance through tactics like internal links and topic clusters. Here’s exactly what to do."
+  },
+  {
+    "source": "Forrester",
+    "title": "Agentic Attacks Are Surging — Please Hold",
+    "link": "https://www.forrester.com/blogs/agentic-attacks-are-surging-please-hold/",
+    "date": "2026-12-10T22:11:03.000Z",
+    "summary": "You’re the victim of an agentic attack. Your incident response (IR) firm took your call. Great. But when can it start work? This isn’t a question you’re used to asking but one you should now prepare for and one that’s going to matter when your team is staring at a compromised sup"
+  },
+  {
+    "source": "Forrester",
+    "title": "We Mean It: NemesIIS Changes Everything, Again (But For Real This Time)",
+    "link": "https://www.forrester.com/blogs/we-mean-it-nemesiis-changes-everything-again-but-for-real-this-time/",
+    "date": "2026-12-10T22:00:34.000Z",
+    "summary": "I don’t like blogging about specific vulnerabilities because we’re industry analysts, not threat analysts. We have amazing perspectives on cyber programs, what your peers are doing, and how the market is responding. There are hundreds of incredible threat researchers that have th"
+  },
+  {
+    "source": "Reuters",
+    "title": "Canada's Porter Airlines CEO and pilots make progress that could avert strike - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdHl5WDUxNHlxSjVEM0hLREpvUW14UG5iMVdic1NfME9BTkUteXVvRjg0dkNyZ3NncHN0VU1BOFBOaUVqMk5sVnZ2SlNsUkZRazNfa1lYMndpeEtqTEhTMmhEdkZuMnVuWTFqNHllOGNOdmV5R0lOMjFGQm9BR1JOUXNsZG5BODFDV3BZNjl6bzBJYk10eUkzbjFaeWRzSjZZb2VkYnp2OFhrQzdTRXJvYWdTRVZKc0dMckFhTGltUGxScEVTSm9UdklDOA?oc=5",
+    "date": "2026-12-10T21:59:33.000Z",
+    "summary": "Canada's Porter Airlines CEO and pilots make progress that could avert strike  Reuters"
+  },
+  {
+    "source": "LinkedIn Marketing",
+    "title": "New on LinkedIn: Act on the signals your buyers are already showing you - LinkedIn",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOODlfS2FzRXFUV3dHWFA1WEMzNDAzOVVTQVl3OHdrbk9abUFMZEdVbTQwNVQ5SzRVcnJ6Zzh6cXpZWVdXYmRhUC1vaDUwU2xfWFBPVHVLODQ4VHhKUWIyTlAxazdreW9STHJYM200N0VucWgyY05MSkRjNlVBM3Q4Sl9xY1JQT3o0M0xyd2s2WkpnY1dFS1dsbzlwelNyRk1vVkE?oc=5",
+    "date": "2026-12-10T21:47:39.000Z",
+    "summary": "New on LinkedIn: Act on the signals your buyers are already showing you  LinkedIn"
+  },
+  {
+    "source": "Reuters",
+    "title": "UN water conference draws billions in financing plans, but focus turns to delivery - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFp1YmsyZ2djdjRaNW9hb0VNM01IQUdBZ2dLTWtmV2VmbzJHanQyLVNjeGFQdHJkYnlIeWdQNlhodkNBdWJWMTJTZ3h3bXMwZ01WREVpT2J6bUxpYldkazJfVDZRLTFBN3VjVUJjSFBQeVVfaXM2MjAyOTY3ekdYRkROd1FDMEptN3hkT1hZbEw4S1ZuNHRxSGhXS3FGUl9KdFBNSkFDcUk1a2I4eXhQeTdjSkh4NGVMeEJQTTdGdEJuNzhNaXlN?oc=5",
+    "date": "2026-12-10T21:12:22.000Z",
+    "summary": "UN water conference draws billions in financing plans, but focus turns to delivery  Reuters"
+  },
+  {
+    "source": "PwC",
+    "title": "Q4 2026 Quarterly accounting webcast | December 10, 15 or 17 - PwC",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02dUJMSWxjODdVODhMU2VaTXphdTZDRURRMmU1SGF3dlNkWTlJdUNOWkxIRUVSb2Nxd2xGekVvTlVyaHNnMS10ZHlxRHRGUjN3Z3BWdW1pUHdrcGdnOHB3TlVGNWd2VkJ5TWh5MDJNamhKTF9tanlRRXY3UQ?oc=5",
+    "date": "2026-12-10T20:58:34.000Z",
+    "summary": "Q4 2026 Quarterly accounting webcast | December 10, 15 or 17  PwC"
+  },
+  {
+    "source": "Reuters",
+    "title": "Leonardo eyes bigger stake in Avio as Italy reviews Iceye's bid - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3NWa3lSc19XZEJPckVid2lva1U3aXBtem1RTTF3eWJUV0liNG1lMTgxYUNZdHEzNVVTZ19Zc2NiS3hjRkh0Y2hmR3gxdmJoU3hpZlJVSTNCMUxVMzV6bDlSMVFrOXB3enRSNHJ2MzNDcTc2V240RHBYdjBiZzhmSG1kUkltUncycjZRa0tJTS1mYVp1Y0Y4NklBbGVEb1JRWW5hWUF1cmVGZzlVV1VfSTdBUzNfMzdmNXIw?oc=5",
+    "date": "2026-12-10T20:47:16.000Z",
+    "summary": "Leonardo eyes bigger stake in Avio as Italy reviews Iceye's bid  Reuters"
   },
   {
     "source": "Forrester",
@@ -64,6 +281,13 @@
   },
   {
     "source": "Reuters",
+    "title": "Putin wants to convert Arctic coal mines into underground data centres with US - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbHFSd2hyWVlNa202Z0M3clVQN1IySG5adVhiUmZCUWdKTWx6ak5nd0lTTE8yMzJua2ZPOFpGTTd4a1BqZjFlZWhwR25TLTBmWGpwV2loWkZYZjZkZmxFMnNfZjdmOGNzLTlQLXdyclRSLWpJdXg3NFNvUl96dmRfcFFFWkN1VXJ1S3VSeTIxcE1jNWJ5VG0ySFlpcU1LVGE0RVNoS3h5T205MF92V095andveFgxMm1z?oc=5",
+    "date": "2026-12-10T16:52:46.000Z",
+    "summary": "Putin wants to convert Arctic coal mines into underground data centres with US  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "Birkenstock's clog glut, growth slowdown force US strategy revamp as shares tumble - Reuters",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVZXSU9wZEhKT3ZCbzdyR2QzSVktYnZrel9iSjYyQkVtRWNPVHpTYWhxSWhDd2dvVGJLbG5jVXFUT1BIbEZWWjBfazd3MVVjaXdVZXcyTWFjTWx3RHA2M1ZCaEZoV1hzaGQxYUdGcWRKUkVteWhyU1lGdEJfamNKX04tUlpYNlJXNTAydloxbXlENmZzUFdGMC1RQVBSSDNQcmF6aVFMZmh5TkUxS3A4eg?oc=5",
     "date": "2026-12-10T16:41:06.000Z",
@@ -98,11 +322,25 @@
     "summary": ""
   },
   {
+    "source": "Reuters",
+    "title": "Germany's AfD moves to end regional public broadcasting agreement - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcFY0UjE4Tkl5RFY3WjdKZHpjWWlPRTNuUjFYaE9NSFpZWjBRN2p6RDhHcEx6UlJ1MGl0LW8yRXlhdkdwWDJjSEcyYUx4VHVtTWpqYVRIcmcyaGFCNl8xamVZYzRuYXJ2NERhVEppN2l4RkNCUVpSeUxuWm5ramN6RHhlc2dab2dWcktQWXpWQ3lrMHBvMWtBTW9tbS10OGM0U2xUd2sxNUVTLVF2R1dkYlpya3NVQzVFdzF6RQ?oc=5",
+    "date": "2026-12-10T15:25:12.000Z",
+    "summary": "Germany's AfD moves to end regional public broadcasting agreement  Reuters"
+  },
+  {
     "source": "Nielsen",
     "title": "PBS and Nielsen Expand Multi-Year Partnership for TV and Streaming Intelligence - Nielsen",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUTB3WWIxY1pidVdXUV9NZTBfeXl4ejlyUVdWM3VPdHhQWEFQazBWSnlhMll6cXhyaDYxUElqVWk3RUpxM21CNng0RWRxRmJXaWxfSEY4dnN3MFJZR3lyNS1sLVpuSkJwNUJ5UHZueE9rLWxaeGxNczZ6dWI4S1BMX2twTkJFaWZMemZnR3lqZEhfR2cwdnVEMDVFSjZLYTYya1UySDdLdnZIeUF4c3E1cjVSdWw0MGpuQ1ZrOVhR?oc=5",
     "date": "2026-12-10T15:05:14.000Z",
     "summary": "PBS and Nielsen Expand Multi-Year Partnership for TV and Streaming Intelligence  Nielsen"
+  },
+  {
+    "source": "Reuters",
+    "title": "Germany awards contracts for military satellites to inspect, disrupt spacecraft - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY0ZmdmlKcEdXVjVDQll0WHNEU195MFI3SjJpQ3dvSkpvNkd0M1l4Ml9HSkQ0NFBoUUtiX212MVV3R1hSV0ZDSjZoc1oySVdaNldtR3IxS1RwQk40V0hfLXNDRjBHUXQwQU9qakNMb1lQcG5uNU5IOGliaGJMdGRXMHZDTDFNRnY4cEt5dHVUWmpobjRweVZRRndqVXIwa0ZBQ21VOXNhODJHSERmMHc4eXJuNGV4RlUzbEJ5cWc2X3NheVhvUm53anFYVXJsZ28?oc=5",
+    "date": "2026-12-10T15:01:43.000Z",
+    "summary": "Germany awards contracts for military satellites to inspect, disrupt spacecraft  Reuters"
   },
   {
     "source": "Forrester",
@@ -140,6 +378,20 @@
     "summary": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'  Reuters"
   },
   {
+    "source": "Deloitte",
+    "title": "Check out this job at Deloitte, Project - Lead Illicit Finance Analytics and Insights Engineer II - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUJ3dEl4T1duTnlwaGlVaV9iQjBrRHQ2MTRRUFJUQTlMMlZTSFF2RnRIdEIyTGE2dTcwdDVwWUg1eWlqZVJ0ZC1VZ0oxV1lXMU5jU3NMRlFGMGxHWlJCcDRaXzJuVnV1N05oV24wMy1fNjFVbnUxMGZlaldMRThmQ3VoaVgzbG8?oc=5",
+    "date": "2026-12-10T14:12:03.000Z",
+    "summary": "Check out this job at Deloitte, Project - Lead Illicit Finance Analytics and Insights Engineer II  Deloitte"
+  },
+  {
+    "source": "Reuters",
+    "title": "Russian government says it is considering port infrastructure expansion to handle more fuel imports - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ1hsUUdvM2gwejJ3SUM0c1lrZ21sM3Ewa2ZEMERMZHdyQ2VmQjN6cXo3MDlyaG1lTmk1bG82OTZnWWo4ak93ZDhvU3dsb2R3UEh6Q0FMSElvQm5jVENxbWxSS0JiTnB5dFVqSkluZDdGcnRuNFhwTzlhWlREclo2SG1xSlJxN1hyNEhSRHRJUmpOUF8xTFg4ekJ1MDlHOWh3OWdFLWJ4MWxnZ2txaVE3a3FLYW5PcXVibWpWOVVBNW9TTGp4d0l3UUxR?oc=5",
+    "date": "2026-12-10T14:11:41.000Z",
+    "summary": "Russian government says it is considering port infrastructure expansion to handle more fuel imports  Reuters"
+  },
+  {
     "source": "Forrester",
     "title": "Dude, Where’s My Context?",
     "link": "https://www.forrester.com/blogs/dude-wheres-my-context/",
@@ -147,11 +399,25 @@
     "summary": "Your customers experience one company, even when its systems tell different stories. Discover how brand canon helps AI understand what’s true, maintain coherent customer experiences, and unlock the potential of agentic digital experience platforms."
   },
   {
+    "source": "Reuters",
+    "title": "Russian Vostok Oil cargoes switch from Arctic route to Suez voyage to Asia - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNlYwbENxMmNUOEVIWk1laFFNZ0hQSld3RG91dWF0R3BLNC0zckRzV2FsRWd3c05FNlVHOGVySTBQczE0bEhuNDk0ci1DMGIxMzhNX29CR1RmTk9fYUg0U2dUeVBVdWdFSWo2QU1oZ1ZzRjBXdmQyVEthZGYyNXlaazh5eDNkazYzU1FzSlVhbzFKaGtzb3Rwb1RLSDdRSDBRSmZHWEFUZi0tN3hZRHpBNmRmMm1LQQ?oc=5",
+    "date": "2026-12-10T13:49:35.000Z",
+    "summary": "Russian Vostok Oil cargoes switch from Arctic route to Suez voyage to Asia  Reuters"
+  },
+  {
     "source": "HubSpot",
     "title": "Probabilistic vs. deterministic AI: Why AI answers change",
     "link": "https://blog.hubspot.com/marketing/probabilistic-vs-deterministic-ai",
     "date": "2026-12-10T13:30:02.000Z",
     "summary": "A brand might appear in one ChatGPT recommendation and disappear from the next, even with the same prompt. For marketers tracking AI visibility, that inconsistency makes it difficult to tell whether a change reflects a sustained shift in brand presence or ordinary variation betwe"
+  },
+  {
+    "source": "Reuters",
+    "title": "UK picks Anduril to develop Apache 'loyal wingman' drones - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEUyRWdGd1g1dHdZWTdhOU5lVWxFZ3M5N0RwU1Y1Nk9hN3Foa3Jmc0otUEYxajlDSHZEb0FySl9UbnpWSjdEb1FmMmhiMzRLQlRDZ2xTZHUtajJqcXVseC0zZ2JxLTk1UDU3YXZyTmFhYnM4VTB1VkNyYkpmaGtXVTJPQUxFQ2lyeVJERlVPSEtsUE15WmVEUUNnRG5wai12XzhYdDRlX2R2azNhZGpjU1pvRGhWdw?oc=5",
+    "date": "2026-12-10T13:27:47.000Z",
+    "summary": "UK picks Anduril to develop Apache 'loyal wingman' drones  Reuters"
   },
   {
     "source": "Meta Newsroom",
@@ -166,6 +432,13 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUp1bWw2SVNlR2RDWTBXTnJqVkRqNmszZENnaThhaEh5VHlHTzRndFlHTkx5Q1lYemUtZ0R2aUlGXzN4LUY4MHNyS01MZTR6VFFrY2F4RGZjTG00UjZtSVFEaVhsSFc2N1dJMmNqM3NwN0dXdDJrVENTWVEybHUxUzZCb0dOU1d0TWRZVmM4Y2cwb1hPMUJDdkJWLV9wUXZtT2tuMm4wdw?oc=5",
     "date": "2026-12-10T13:02:32.000Z",
     "summary": "Putin says Russia heeded Trump's request not to touch Coca Cola bottler's assets  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Carlsberg to distribute Diageo's Guinness in nine European markets - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTRaamhQdjR6NlVOeVAtaGlQWXZsMThMY3JZMkVXLU82QVlKXzBxNTNoOHpFQ3VnRkt5UE0yQjJ6T2FyMzI5azBaT2N2ZDhFVlV2TlBDTVdnNUMwb1lRNm0tb0pNWUxxaGItTHdON0JqLXBlcXE4eE5GTnBFZnhCM3NwSV9YMmJ5WTNlNmRja3ViSFZXX09xTF9jaG5EVXAxMlpfVkdBV0REQmVLelJzNEZIN2xUYkZuTFE4ZQ?oc=5",
+    "date": "2026-12-10T12:55:43.000Z",
+    "summary": "Carlsberg to distribute Diageo's Guinness in nine European markets  Reuters"
   },
   {
     "source": "Nielsen",
@@ -190,10 +463,31 @@
   },
   {
     "source": "Reuters",
+    "title": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTVsTnc4eUxDU1ozTUlJcWRvd0lQNmoySmlma1JJNXlZSEpnUUE5WXRLbU03SEl4LXJNdzllZjB6Wkt2Mzdva0xwUjJCTWhRX2tEZTVxV1c4eTlpZE0weW1rMFRuMDIyZ3RkMVFMejhOVk1DaXdRazM0cjJKdlR6WXdRTzNUVWU3LWRnZk45bVNiWi0wTC1mQ3dUVmFwZEN3Sm9vOEIyN1piRV9TYjdhbzU2am9EMXppVHRjTEdzWQ?oc=5",
+    "date": "2026-12-10T10:05:39.000Z",
+    "summary": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Japan deepens Middle East oil ties despite Iran war risks - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEtkbUlQa2NseEFUNnJxNGhfWHlSMjMyampIZFp3d054dWxyX09kd1UzUnRfWlQybzRtTHQxX21Vc3pydkJodUhXVUhMbk9UTWtnR045ZE1VTnlvRXp5cUZkWjRpQ2V2X2RLM0R5Z2tEZkxIWUxKZXJTOEl4ZUdmZ1JRNmV2dXJLT2JTVDllbk1MbVdheUFsLUhoNi12SWFtZ2lGZF9uMlUxdGMyelE?oc=5",
+    "date": "2026-12-10T09:57:27.000Z",
+    "summary": "Japan deepens Middle East oil ties despite Iran war risks  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "EU proposes product act to block unsafe goods online - Reuters",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVm9SYmFJaXNiLXJSSF9BSVZVbjFkb1hnYnpnQTIzdHNON1RtVTB4SUZ5b04wVVFnaF96dzlkWkY3TU1xSWJRQTNSLURpekFnbWFLejJueGIyMUhwMnZVc1hLcUozZ2lULURWNTB1SmJJeDBVVjlmZHB1Ql9pWk9rTE5Lb1hqVndEeFZibVNnN0tpV0tPTzNHTTBUdURLdUdIV2hVWEtNazJ3cGlkUGJJ?oc=5",
     "date": "2026-12-10T09:52:59.000Z",
     "summary": "EU proposes product act to block unsafe goods online  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "'I regret nothing,' says man who slapped media tycoon Bollore - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU0NYV1ZBcEplQy1UckVwVDB6bEhKVksyclJuTDBfN3B1aHJid250b204UHVPY3I5dnp5UTR2dGZINkhJdG12OExXSHVPYTB6X09vM3QwSHN2azNTUEs2T1lybU9GeXFtdWZ4RVFhLVNhd3BxQ2NHbHNMNk1YYnBDbzdyMms3RFpJaUg0SnRlNEpiSHNfczlWOE1IcjBTMVZhaU04WDZ2N1BSRzhibGFmYjBhMnBIckE5?oc=5",
+    "date": "2026-12-10T09:51:43.000Z",
+    "summary": "'I regret nothing,' says man who slapped media tycoon Bollore  Reuters"
   },
   {
     "source": "Reuters",
@@ -292,6 +586,13 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNlJCQk9wbkR6MVhlYzE0ci1GNVFnOVNPbndlVGZYUWYwdzVfcDFrLXRsc2huYXhmcnVVRTBhZUQyOXZpd0MyXzhGYnB1OVZUTnlLbHZqeUhvVldkbm1sS0czTE9fcWFKQk5WdXBFYldGR2F2WDZ4YlBWcHV6WGJzNkFvcVZDWlpxaGpUaXJWY0MzQld3Q3VjblVjaUM5b1pNRXJWS2JwckZOd0tnelBtY25pT2Q1NUNwOHZUX0gtT1RIbjIzX082WXZDaw?oc=5",
     "date": "2026-12-10T05:30:18.000Z",
     "summary": "Analyst | Data Analytics | Mumbai | Engineering | Data Modernization & Migration Job Details  Deloitte South Asia Careers"
+  },
+  {
+    "source": "Reuters",
+    "title": "US inflation remains high, but lower gasoline prices offer some relief - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
+    "date": "2026-12-10T05:06:00.000Z",
+    "summary": "US inflation remains high, but lower gasoline prices offer some relief  Reuters"
   },
   {
     "source": "Reuters",
@@ -407,6 +708,13 @@
   },
   {
     "source": "Reuters",
+    "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+    "date": "2026-12-09T21:46:00.000Z",
+    "summary": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "Boeing says layoffs will not affect 737 MAX production - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5",
     "date": "2026-12-09T21:42:38.000Z",
@@ -481,6 +789,20 @@
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUTh1WTVZYzFiLU5uejNnWGJrYU9ZdmFXdzljbE83WVFZVlJuRUI5OVRZaVh4XzFneEYzUGgzZWhvNTRNX3JOSVppMjJlZnZ2c0IzaUZWLXFoc1FsZkJQQ3EyYWIxbGpmOU1WWjRRSEpHV2U1N3p5UzFCZ0tOX0JlZ21LakhxQWp6WHVfVlp2N05ySEZ3R19iSUI2WC1YMWNNVlBqU2FwZExlNFVCajctRF9GaENyVWl3azFrR0hYN0VmYk9rM3lfUkp0YXJVTnB3RHlFVnRYWjd2U1k?oc=5",
     "date": "2026-12-09T19:51:43.000Z",
     "summary": "New Zealand urges action on Airbus fire switches that can trigger unintended engine shutdowns  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "More than 80 crypto firms jointly commit to developing post-quantum security measures - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0lCMXp2V3JpMk90dEFRZVVybUpPRE5EZmttWEdIWUZydG92YTd4QXp3UW5HYUNMc1AxdF80SzZHQUZGenRDLThOUFRTWFRxUXdYVG9kaHZWUGpCTEFKNVpRVDF3WmZkTEJ3YUgzMjFxTXU2VkcxSEZCQkNJd2lhd1lSTWVhaEx3ZlJsWnNSWEpNTkJ5NFpYNHV1UFhzUXY5YUFuanQ0Ql9FTGIwLTVnMVlQMXJab3NZRkE?oc=5",
+    "date": "2026-12-09T19:37:31.000Z",
+    "summary": "More than 80 crypto firms jointly commit to developing post-quantum security measures  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "PepsiCo names new US food and beverage leaders, scraps delivery integration, internal letter shows - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdVhtVEtQOENuS3pKTk9LOU1wT2dlejFjUzhmVUE4S0lNZF9pV3NDbHVMNVdOYzY5R1k3NW1WaXN1cVFXZ0dpdVR3RmNnWXdpTDI0MFhscGhEaGlMYXg0UFc5OERNNnJuYk9aamVIajRvQXdIczV2ZGR3aHFmT3h6UC1tZ0VjcENmYVVNS3VpazBFamQ3UmtWS2E1MHZLT2czNzR4Vk0zR25nRGY4emtHVHNfVUstcnhHLVg0eXdXVFFZNFBRY3hKOHl3RjJkQ3Zhck0wODljMA?oc=5",
+    "date": "2026-12-09T19:17:43.000Z",
+    "summary": "PepsiCo names new US food and beverage leaders, scraps delivery integration, internal letter shows  Reuters"
   },
   {
     "source": "Reuters",
@@ -1510,6 +1832,13 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMFhWbTM0NWJxR1NuUkFIWVJLdVY0V1UxRlV2LXk4UHZqM0d4ZHRzNk05bGdYSy1TSkJqSHVYTGdweGVPOVB5cVU2YTdISkFZcWxMVUpZd3VnaG0tcHdBYVlfVnFGWTdNOEVyTGVJUDNvZGFaQm1qTWhpQldzdXFiRnFIWkEzR2hDYUx3OXJlclQxdmtiLXdpdnloVmFIeUVKMmU1LURNdmNiWTVEUmJxQ25SM2NsRm45YmFTUkFfVnF3cmtCVnR0TA?oc=5",
     "date": "2026-12-08T09:58:02.000Z",
     "summary": "US in talks with Glencore, First Quantum to build copper smelter, FT reports  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Australia cyber wave hits Woolworths as retailer suspends online services - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTFZLbGNwNHBJbUIwRXNLV1JhYzlEUThEUE1COFdUQWJQQTlUd1FRQ3Y1V1FzdTV1M1VOQ3lEMkk2X3VpTndONkJqbmR6ZW1WMUNxSGFmUWdHVlRfMGd0c1lHSXZUYVJDUzhJbmo3SFg2YXRpU2N0YjQ4YmY5enA3UF9nNFMtejJCb011S25SVmJUTVZ1LUNKQXJZSENvaGcwaGRtS2ZNUkdUY3NMWmVqWWwtRFlQeG9YcDFBNWd0cG9BNWFvYjl3UnlDUHRYQXVT?oc=5",
+    "date": "2026-12-08T09:35:13.000Z",
+    "summary": "Australia cyber wave hits Woolworths as retailer suspends online services  Reuters"
   },
   {
     "source": "Reuters",
