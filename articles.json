@@ -1,5 +1,278 @@
 [
   {
+    "source": "Reuters",
+    "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+    "date": "2026-12-16T17:09:36.000Z",
+    "summary": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement  Reuters"
+  },
+  {
+    "source": "Forrester",
+    "title": "Your Laptop Gets EPP/EDR/XDR — Your Smartphone Gets Thoughts And Prayers",
+    "link": "https://www.forrester.com/blogs/your-laptop-gets-epp-edr-xdr-your-smartphone-gets-thoughts-and-prayers/",
+    "date": "2026-12-16T17:05:58.000Z",
+    "summary": "Smartphones have become essential business endpoints, but enterprise security strategies haven't kept pace. With sophisticated mobile attacks exposing critical visibility gaps, it's time for security teams to reassess how they protect these devices."
+  },
+  {
+    "source": "YouTube Blog",
+    "title": "Celebrating a breakout year for YouTube Music Foundry",
+    "link": "https://blog.youtube/creator-and-artist-stories/youtube-music-foundry-class-2026-recap/",
+    "date": "2026-12-16T17:00:00.000Z",
+    "summary": ""
+  },
+  {
+    "source": "Reuters",
+    "title": "OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY2F0Z1lKWE5UelpCbXl4eGpMR3VNYTlFVlcxZ0lJenE5c0xIWm9lcGk5U0k5Q3NKaTE3OF9oQ0Q2UW0ydzRpTzFRZXR2UGZXV1pFb2dtcl9IWTdFWWlnSVJTUEdzcWNiQ1k5UEdyNlhlRE1UcmFCcHcwd01qU3BpUVJ1MjdhajRoTXg0Xy1JMDF3dG00VkVSNmt4bmZUZmItOWtiZldlTVNCZlo1cWhGT1ZsTzAzSV9lUXhsTURDdXhzbzgwZmNHamdLUjVJZllHN3JMR0p1cw?oc=5",
+    "date": "2026-12-16T16:44:00.000Z",
+    "summary": "OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "M&S targets a bigger slice of Britain's weekly food shop - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWkw5LU9UQzhuTm1RSjJIX1gyTFhtR19Ua2tVRFI5QWpCZUltX1JscTBMZ3lyOXVjci1yOEZQSmRTd1pGODZ5Ni1sNElvTVVvUTRGWW5sUEoyVnVwUVl3eVUzYWlXeUtydFo4SEdCOVJQVFRSdU9kZDZaaUZrck4wRFBKbUllc09HVWFmNFVKQVJuOHozRVZHdllYT2dBM09kdEpBU3d1THViX1llV2g4?oc=5",
+    "date": "2026-12-16T16:33:19.000Z",
+    "summary": "M&S targets a bigger slice of Britain's weekly food shop  Reuters"
+  },
+  {
+    "source": "Forrester",
+    "title": "ARTEX And AOFs Changed Attacks; You Have To Change Defense",
+    "link": "https://www.forrester.com/blogs/artex-and-aofs-changed-attacks-you-have-to-change-defense/",
+    "date": "2026-12-16T16:32:40.000Z",
+    "summary": "After years of hearing about “AI-powered cyberattacks,” they have arrived in the form of agentic offensive frameworks (AOFs) such as ARTEX, Cairn, and PentAGI. Organizations are currently reeling from an onslaught of attacks that use these tools, and incident response providers a"
+  },
+  {
+    "source": "Reuters",
+    "title": "Iraq signs agreements with US oil majors to advance projects, boost output - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkVHaVRPYzU1ZW9ncjVrcUVqSDYxRjZBTG1kSW1iM0l6bGtmSF92aGc4R3dOdmlwSmtrY1p1bTlKa2R6bDhSMkRGM2h5NnlveXp5NmhTNl9Qd0ZLcnpLeFlkeDduNUFVbUFtMU4yX1dPbC1hQzd4ZGdqWFYwVHBjNFlXVUZnYnY4VWZDbFlKME1LUVdMcDRDT0xhOFgzREpZZUp3VjQybE53T1Q3SWhoTUpJTWdrSGcyY0E?oc=5",
+    "date": "2026-12-16T16:12:39.000Z",
+    "summary": "Iraq signs agreements with US oil majors to advance projects, boost output  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "UnitedHealth to restructure pharmacy benefit manager as standalone unit - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGt1RFNLbzZtS2FxWFJQRkdXQmVJUENxTFlzVGs5a1Rqd0FUbXFWNmcxWVhXU21pc0ZvTlU4WEpWTW13bGd6THpYV3BJNU1GWmRXN2NNaXZXOHh3MkVBRnlPajdUWXdkWFEzdkJtMkFkTU15dTlWV3RZWHlqZldzMW9kNUZ4S0tGdVRsWWQzNmlWSFJIVFFRSmRpaUdZb0M4NG1kd1JCWDFpMDNUWkhkNnhYX2xPRXJfNGc?oc=5",
+    "date": "2026-12-16T15:52:47.000Z",
+    "summary": "UnitedHealth to restructure pharmacy benefit manager as standalone unit  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Lower gasoline prices curb US retail sales in November, but other spending strong - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
+    "date": "2026-12-16T15:51:44.000Z",
+    "summary": "Lower gasoline prices curb US retail sales in November, but other spending strong  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "S&P 500, Nasdaq climb as rebound in chips leads tech higher - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+    "date": "2026-12-16T15:44:33.000Z",
+    "summary": "S&P 500, Nasdaq climb as rebound in chips leads tech higher  Reuters"
+  },
+  {
+    "source": "HubSpot",
+    "title": "Why your brand is invisible in AI-generated answers",
+    "link": "https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers",
+    "date": "2026-12-16T15:15:02.000Z",
+    "summary": "A buyer asks ChatGPT to recommend the best tool in your category. The answer names three of your competitors. Your brand isn’t one of them, and most teams have no way to see that it happened."
+  },
+  {
+    "source": "HubSpot",
+    "title": "How to prioritize your AEO recommendations without guessing",
+    "link": "https://blog.hubspot.com/marketing/prioritize-aeo-recommendations",
+    "date": "2026-12-16T15:10:02.000Z",
+    "summary": "Answer engine optimization (AEO) is relatively new, but we now have enough data to stop guessing about how to prioritize AEO recommendations. Three years into this emerging field, the mountain of experiments and data has grown to back up the advice."
+  },
+  {
+    "source": "HubSpot",
+    "title": "Custom AI agents: How to build, test, and deploy them",
+    "link": "https://blog.hubspot.com/marketing/custom-ai-agents",
+    "date": "2026-12-16T15:05:02.000Z",
+    "summary": "Agents are now a normal part of the modern marketing landscape: HubSpot’s State of AI in Marketing Report found that 86% of marketers say their departments use AI agents. In fact, 76% of those teams have seen agent use rise in the past six months."
+  },
+  {
+    "source": "Reuters",
+    "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5",
+    "date": "2026-12-16T15:02:45.000Z",
+    "summary": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Databricks valuation rises by a fourth in four months to $236 billion - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEJra0RJbTZQZHphX1VlOU92WUF4YWlyMUhrejQtMmJMempCMURUQkJoeVJiU3BFQ1BYNEI1VHJfQTFGUkpxM2dPYmVnRkhSZmh6ZDVOU1JnbEl1RTFFSlMyZHNuTjNsbWpmSVNYS3FMVEhwWlpSbzBLcm9RYmIyalI5dEFlbFQtdEk3eGdUVmJGdVA1V1N3bEpZWmIySms?oc=5",
+    "date": "2026-12-16T14:43:39.000Z",
+    "summary": "Databricks valuation rises by a fourth in four months to $236 billion  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Euro zone growth slows to six-month low in December but new orders and confidence improve, PMI shows - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEtBMW5sNHhDTDh5dGE4SDU1N1lHZXRaLTJ0MzR5a2FVbjJ2OElwdWpyZ1JVTFhxNFBSaXA4Qmkxd3ZleDJNeGhDekxidXkxek52LU85dUpfVlhteHoyTTBMcjVkcEdPaDJqbkV4Qnh3UmxiUFVUUzNpQmkyd0hnTW0wTkM0VnNESUxNSXh4bUlfek9GTkVkRmFzUTAzWDd2NV80dE1TaDRmMVJ5a19pNHJoVWp4TUEzbDdpU3ZNMW9rUWFoNENFdVFn?oc=5",
+    "date": "2026-12-16T14:35:49.000Z",
+    "summary": "Euro zone growth slows to six-month low in December but new orders and confidence improve, PMI shows  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "AI anxiety moves from layoff worries to existential fears - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0lnbURHRUVkb0xsczAzN1VPNU93NGZwY3hNYWdVNDZ4NUtfaFRHbjgyNkUwaUl3cHVVbDVxUnJ4aVJhR2tHVkVHVWRYMjhFVldtZmNBZ0NXRUtxQ283dW0yRmdYdTZNelctMS1ET2Fka1ZFREFRb3BvUGdjNHIxT3VvY2hFcU1DeTdpSjBBNHhhX241N1NkbmVFTjRSeEtvbkh6bVpCaHM4MXVxS0RnYXJSX0lldzdLcUx2QmFR?oc=5",
+    "date": "2026-12-16T14:18:00.000Z",
+    "summary": "AI anxiety moves from layoff worries to existential fears  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Round-the-clock US stock trading starts slow, but American market rumbles across Asia - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXVuVlNiMndYek12X291OFFXY2E4OXRXZVdsSUtHcFlZRDVYNExXUThzV3FuUS1xV09KS29kQmE1TFFCT254dGx2OWZuMnhvdlpzNHVMTXlaM0xSekdjWnIyZkdpa0E2TVdrSFZJOTFCa3B6Mmo2Q2hxYXduOGJXVUJLZjh2WEVUVHJfb3BlTVNPQ21RemNRbkVGM19PalV5VEhoRTM3M29oMER5Ylc3VUxWM2taSGFLV0tMVDJKdGxlNmM?oc=5",
+    "date": "2026-12-16T14:11:52.000Z",
+    "summary": "Round-the-clock US stock trading starts slow, but American market rumbles across Asia  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Meta launches teen safety controls for Instagram, Facebook in US - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaE16UnRGVzhFbjk0YnlFcFg2bTkxejRKNnVKZV8tZFpTaDNUN3pOUUE5UnBLUUtzR0ZGc29aSFM1WTJnUHJWQldTc040S0ZLTVBxRDQtYlUyTC1XWlNralM1VnRQT3Qya2F3WXkzQzVSbGNzc2FldFVMNk1fcXl0ZnJpODI0VEFuOGFXbk5ZODBqTGZtU3JZbXVNcDREMlNOZ1JF?oc=5",
+    "date": "2026-12-16T13:43:06.000Z",
+    "summary": "Meta launches teen safety controls for Instagram, Facebook in US  Reuters"
+  },
+  {
+    "source": "Meta Newsroom",
+    "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
+    "link": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
+    "date": "2026-12-16T13:30:06.000Z",
+    "summary": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. \nThe post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom."
+  },
+  {
+    "source": "Reuters",
+    "title": "European Commission accepts AliExpress action plan to comply with EU digital act - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOUtnXzJQek93dE11N01ibHNiNHNGa2NtLUFSeGV2aVI5Yl9MRGRhbUNRVF9OSDRnaWhrbXNhaHFpNkxsWlJlQTJLeXVHSzlsRFhnT09nV3ppdVFybldUMXVMZDBMelQ0WjFhWWpkcXhxazE0QU1aZVlNb21BZTNPQi1jSFpCalpYOHFGNERjSnZ1N2ZxUk5yQkIwdGRRemJKQU9uNG9VZVRLRGxpZjNLc2VULXhKN1Ixd0s0YnpTUWxPTWdfY3JtWWViMlVUaGlYYk5ZS1N3?oc=5",
+    "date": "2026-12-16T13:20:20.000Z",
+    "summary": "European Commission accepts AliExpress action plan to comply with EU digital act  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Fed survey shows CFOs expect higher inflation in 2027 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTY3emtxamRPMUg3cV91ZlZWOFppSS0xWTU5dkZGQ0dMaTRkTHkybFptTU5QeHduNjBOWFZ4S1BPMGVwYnF4ajdmQlYwcnFPUmpTdEhWRjYyR285WGNfU2tZX3JnTXl0S1kyYmNCRk9ieEdhU1d1dkZWbVRpaEJJaWJCYU0wYWhkbzlBdGtSdlNoZklGRWNiXzdwdw?oc=5",
+    "date": "2026-12-16T13:15:53.000Z",
+    "summary": "Fed survey shows CFOs expect higher inflation in 2027  Reuters"
+  },
+  {
+    "source": "EY",
+    "title": "Tax Technology and Transformation - Finance Transformation - Data Engineer - Analyst Job Details - EY careers",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYkQ5OG5KOVBUYkxGZ2xoMmFOYmZRQXhSdms3RFMzZjFVazVZWWRFUnd1VkNHVUxHVzNoMkZVa2RYQjdVbEhXLTM2ZTNqNFE1dldoTTRid3JaRVM5dTJTdnhQeV9DeS03VDVKUklKZ1h3RTN3ME91anJSc2tRa0ZDSjZEQnRnX2lCV3c4TklTMWpwY2I4aEZPd2NuaTNfZ2R2X0JtdVIzLUdvOWxaWjJXc2FlYVBIbVROUHhSMHZXcklYajA0VHg2dXJvNTliZzYweFlMUXdxYl9qZkE?oc=5",
+    "date": "2026-12-16T12:59:11.000Z",
+    "summary": "Tax Technology and Transformation - Finance Transformation - Data Engineer - Analyst Job Details  EY careers"
+  },
+  {
+    "source": "Reuters",
+    "title": "FIFA slams door on independent review of abandoned investment plan - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2ZwVm5KNTY4S0hHUndiM3I2cU9GLWF6STg2UFJickdjUWRYYXpfRHIxZERtM0FLZEstcW9DbzVOUzZ5TmNISmhqX21jY0g3YmdhemppdmVKX2I0SmNHOTVmV0Y2R2dLZmJrSDdiUFV3SXhpcTdXejlKSzZ6Yng5b0o1WVZFN3JpcEYxMERIb0ZxUGpHZXNTTnkxUzE4MDZtQlFHdzBQeXZsaHM4NkRJd2Q2M1M2MFdyM3NYdUtpLVFZc2RVek51eXRXVkg?oc=5",
+    "date": "2026-12-16T12:55:45.000Z",
+    "summary": "FIFA slams door on independent review of abandoned investment plan  Reuters"
+  },
+  {
+    "source": "Deloitte",
+    "title": "Clients, Strategy & Growth – USI Digital - Associate, Analytics and Insights (Sales Enablement & Operations) Hyderabad - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxONVV3WE5DWkZQdzdoSXhvd2JWZ0dCZjU0cHc1N0xZQWFmS29SRDhpYjQxRkJ1MFVjWHUzdVJRdmJIVXBSNzhkTDFhWllUX3g3cXB5NlJoUWNDZFZNQUlSYnFldjV1cUtCS0cyS2dRUVBscmRyc3ZlUW10ckVVYjZTUnFoUGxuNkZ4c09HY0FrRG9XVDJmZ3p3d0hnUzRjNFM2aVROME8zb2lsbHFUdndMVjdxdmxXNDFrTXVlQUdKemdPWVdSc1o4VWpfMTZBQzMzX0NRTEpKZzRXZTE2RU9PVE1jRlI0SXh0eXJDem02S0t3LTlfQjhJMHZQeGRCNWZaTmlHLVRB?oc=5",
+    "date": "2026-12-16T12:53:13.000Z",
+    "summary": "Clients, Strategy & Growth – USI Digital - Associate, Analytics and Insights (Sales Enablement & Operations) Hyderabad  Deloitte"
+  },
+  {
+    "source": "Forrester",
+    "title": "The Power Of The CIO Network: Reflections From London And Paris",
+    "link": "https://www.forrester.com/blogs/the-power-of-the-cio-network-reflections-from-london-and-paris/",
+    "date": "2026-12-16T12:20:11.000Z",
+    "summary": "Earlier this month, I had the pleasure of hosting two CIO dinners in London and Paris alongside Forrester CEO George Colony. Both evenings brought together senior technology leaders for some fascinating, open, and honest conversations. We started with a simple question: What are "
+  },
+  {
+    "source": "Reuters",
+    "title": "At least five dead in Kenya after hundreds eat hippo meat infected with anthrax - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbFlULTR3elg3U0ozSi03QUhlWV81eFd1a0h2dmF3VktuRHJvSHkwUzhyUFJCRUhKUlJHSDl0QXpQazdjZkwxNnlGMlpXWlB3c041dXktY1ZRVHJmMlB6aDZkOFF5bjZnOFpDcmNPSFUwai1OX0NIRjNxS0NJcGFyVnRzT09FdFBTQ0xmcDNacWxMSWUwb3F4UkhPNGZILTlXWVJfbElyWmRUSGE5WlhfSDdONTZSTElpemFBQ195a0VqQjdYQjdDUnVabWxwRDg?oc=5",
+    "date": "2026-12-16T11:54:33.000Z",
+    "summary": "At least five dead in Kenya after hundreds eat hippo meat infected with anthrax  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Romanian fighter jet shoots down aerial target after airspace breach - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV1RqSFdaeFFoREdoMDVSd2xaMlZyY3R6cm0tUU1UenVmRlc3dnd0Z0dfQ1RJblpKeHZENDdLSFZCcndadS1fRFJvRXJVeTVDOGlITDR1MjBJWEhsVzdJMnVGMHV5bTNpRWE2V0t2S0QxR1liSUFuSExMeV9ydGRYdHBpaDNnc0QwVmZpRmEtRGc5cDNWZXNSMjBLdWFLMEpwR0pnWlJQQjhlNEVETURITnk2aU9kejBSQk5BMTV0c2tqRlVRS29DUWxFWlBRZVZ6RW5SbGIzU0ZNRms?oc=5",
+    "date": "2026-12-16T11:46:34.000Z",
+    "summary": "Romanian fighter jet shoots down aerial target after airspace breach  Reuters"
+  },
+  {
+    "source": "Meta Newsroom",
+    "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+    "link": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
+    "date": "2026-12-16T11:00:12.000Z",
+    "summary": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world.\nThe post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom."
+  },
+  {
+    "source": "Reuters",
+    "title": "Volkswagen weighs adjusting China-made software for European market, source says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMkdVLVZ5VlA2Q285ZUpnZ2prV19JQ1J6TWdndlJzX3NaeTg2MUlHdlY0Z2Npd1RuWFN2MjlRb3N5Y005ZjNadW1XbExsU2RwalJucFoyTDktNjVSUlYteThSZDQ2NlNVWmI2dXltR2p2cTJhUFNEbTFUMGhuT1U2cXNPRFJOeEV5S2wtcFE4ajNILTRfakdRTUJ0V3poSTRUcG5XVFdSVFRKNUxPLWZMTmxxZzBrVHZmVDJlOTRycVg1dG1fUHB0bU8teVFoaXVsN2RyS04yWGRRVmxSaGc?oc=5",
+    "date": "2026-12-16T10:36:20.000Z",
+    "summary": "Volkswagen weighs adjusting China-made software for European market, source says  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObVgzVVpEb2h5QTVYeTc2TDduU1Z0U1F3Z2tvcmg4LVNEcjZ1REtYVHNkUU81VjhXMDh0STBvTUlvU21nTHByLVNmLU9yQVNEc2RXeFVsTVRWSHlGb1RyUHhOamhNdG54LWVneFVOWWtMX3ZzWk1KTnd3ZXBsQWV3cFlSMVRGSnozN2lzWnIzdTZCMFdEdmpJbHF5bGYxRHpadGRaVWxiQVRfeEp1NjIxRG1Sd1gyYlljWk1fZGl2dktWQQ?oc=5",
+    "date": "2026-12-16T09:41:15.000Z",
+    "summary": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "German business activity growth slows in December, PMI shows - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdE8wQndfVVR5b1h6LTFGa3ZWMnV4dmxJNHdOLVd6WDVoRk1SZ3o3Q0RXaGw3blNMajZIUGIzbm9NaVZvY1dQZDdRejV2UzFmb2ctMG1vcVRTUGJGMUxydmdOWlZFek9mTEF6bVJTM2l2N01MU1p1anppcGpOMDB2UUc4NlVaellWOGN2eVRuRmhtRjdUcXYzUkZSLTNnUkdkaGV1WUMxTGpMVjA?oc=5",
+    "date": "2026-12-16T08:41:43.000Z",
+    "summary": "German business activity growth slows in December, PMI shows  Reuters"
+  },
+  {
+    "source": "Gartner",
+    "title": "Gartner Survey Finds Only 24% of Executives Say Their C-Suite Shares Accountability for Technology Workforce Enablement Outcomes - Gartner",
+    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNUTQ4Ykt6Z1FjeXctbjY3cTFQMzMyM1hVdno1NFN6SlVIeTZzZkhRVV9qbkNHNU1iWWpHSjJmM2lZbmNqbmtqX2pfd210OWVUZlNYc0dnWGljR2VxdTdwTVUtSVZFOUw0TDBieEZ4NDNKMVBoakZMZEw5YV80LU15STdsWU45TkFIUkhMNW5vcFczaVl1bzg3VGp2QTR6Y0E2OGFVSHpYczJkU05rN2R4Q2ZZZjltSXRfMlgxZG00M3BvNXJVeFoyc2NjTThxQnczSmw5cVR1aTExWW5BZDBJTkRQN3FTa1FnWTBWd0RGbDZWd0VIQjFmU3VRcHFSLUgxUEMyOERveDc1ZWpCcHRjMjJYamprTmNQZmkyQkJoVXBONFE?oc=5",
+    "date": "2026-12-16T08:31:30.000Z",
+    "summary": "Gartner Survey Finds Only 24% of Executives Say Their C-Suite Shares Accountability for Technology Workforce Enablement Outcomes  Gartner"
+  },
+  {
+    "source": "Reuters",
+    "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5",
+    "date": "2026-12-16T08:25:14.000Z",
+    "summary": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+    "date": "2026-12-16T08:12:46.000Z",
+    "summary": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "India business growth hits 7-month high, but confidence dips, PMI shows - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb0VjQlNfbEhka0lnQnFpSFo3dmM5QjV5NVYtaW1aUWhkUk9td1FWT1R4dWZEakQycW1IVXhOX1VUc3g5MDJpUkZJRlBJOS02MXFmeUIxeEpuaUo1YTFUZGR2QjZzbFVwalRaSm5oZ21YVGVjOE9rVnZ3Q3o5VXVQbTZsVXNrT2dQUDdJSTFrQ1BJVHhDNkZtbkFna0FPOFpJakRicmhDMkF3dmY4c084N0hYRkM?oc=5",
+    "date": "2026-12-16T06:38:39.000Z",
+    "summary": "India business growth hits 7-month high, but confidence dips, PMI shows  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Treasury curve flattens, but economic message remains unclear - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlV2MzF5eXdnV1ZsSkxWR0liN0loUEFGN1VsUUJBM01nWHZkRlFTcVJ6cXhRMUpRcUJXSHAzdzBuTWlqQ1VRUEdLSnUyakhwSGhKcU5ZZmRjbnB3QjJVNll0VXlYNlYyLTVKNnVQUDU0bmdZUURIRFU5VGRxTVZuMFNOcjVsVmdIajZuRHJMbFhJUUZPZm1KalV6QXFPaGpxamNv?oc=5",
+    "date": "2026-12-16T06:03:45.000Z",
+    "summary": "Treasury curve flattens, but economic message remains unclear  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "How a 'low-wage trap' feeds anger in protest-hit France - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmxWYUVNWUZ3Y19aTFBiSVZBREh5cUVKT0hzUkI4WkJhQnh1eExncnp5Tm5POW40N1kzR3RfbjlRcEVZVWVYRzRGbXdtRVJkendfWGRmN1hucGdrZ19DS05jcm9TandMZTRHVmdab0Zwa1FpQ19VSmllR0NWVHNCZ0tZMlNaTDdObnFsREU1ZDRJMGV2TGo0d0M0MTNpUHl0LXRsb09xYmVweGM?oc=5",
+    "date": "2026-12-16T05:51:33.000Z",
+    "summary": "How a 'low-wage trap' feeds anger in protest-hit France  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Goldman Sachs expects Hormuz disruption to spur global energy investment - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHNEZFNZVnJyZ1hDNzItZnN1VFFPM09OTGE1SjJPZ1RMeU8zalBucEI1WUdUeFFGUzFqTmNmM0Nuc2EwM00zeHV4Nk5rWm1aNjcyZDdWeHZIengzU1h0b2VER0FYcmdFcDdCaU1rNUhWWXMzWE1zT0VTR3p5M1hsV0NKV2k1b20zSURpQnlkWDh4akEta2pfMF9KZjlncXl2T3NrYU9WTlVyV2FxSDJlN19rek5qOVpfQlktNW9B?oc=5",
+    "date": "2026-12-16T05:50:57.000Z",
+    "summary": "Goldman Sachs expects Hormuz disruption to spur global energy investment  Reuters"
+  },
+  {
     "source": "Meta Newsroom",
     "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
     "link": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
@@ -12,6 +285,13 @@
     "link": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
     "date": "2026-12-16T05:16:27.000Z",
     "summary": "Muse, Meta’s personal AI agent is now available in India.\nThe post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom."
+  },
+  {
+    "source": "Deloitte",
+    "title": "Check out this job at Deloitte, Senior Consultant, Data and Insights - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VWGZvN2ZpYm9WYklTb2lhRjdxMDZSVFlNNG1aRGduYzBfdmNObFJtUWNkNkN3ZmJGMmQ4RGVudkd1NVlUMnJoYXAwWFppclFDUTU3R0RyV0lHdTVPc3lSM2E2Uno5c2lPN0pyZE5aSnA?oc=5",
+    "date": "2026-12-16T05:13:52.000Z",
+    "summary": "Check out this job at Deloitte, Senior Consultant, Data and Insights  Deloitte"
   },
   {
     "source": "Reuters",
@@ -29,6 +309,13 @@
   },
   {
     "source": "Reuters",
+    "title": "Japan's November oil import price in yen hits record as Iran war drags on - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDMtczZTVlgxSmVUWXdHejJjdEFuNnBaNDZjeXM4OUc0NmtHX1lhWDRaOUVSNXNQNFRLNkY0Y25tS2lrQlB2VTlUZklvTTdTMDZmS05NNGpXTng3SFlKODhkcExBRzdORGdDWlpXTDgwc3pyRmF1ZXFONXlrbHU5SWJlYXk2TG04MXR0eVlzc1lmbW5QZk56a0EyY2ZoNHotNlN2SVBKNVI4MWVaQXBJWU55ODlndw?oc=5",
+    "date": "2026-12-16T04:30:09.000Z",
+    "summary": "Japan's November oil import price in yen hits record as Iran war drags on  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards - Reuters",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
     "date": "2026-12-16T04:21:04.000Z",
@@ -36,10 +323,24 @@
   },
   {
     "source": "Reuters",
+    "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+    "date": "2026-12-16T03:32:02.000Z",
+    "summary": "TSMC picks Texas for new $22.6 billion chip campus, governor says  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "SpaceX reports small fire at Starbase test site in Texas, none injured - Reuters",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVnBtMzByLUtEeUl5eDZ1NURRUlgxeFdOdEJqUldSNDVZVDlkbEFUNkpneUE4aHU4bW1INHRkNnliZF96SFBsZW9IV01EY1BBbWVWeDY4bnN1M0wxaDJnalY0YkZqWVBFcFNBaWEtamd2dTVVU05QcTJuN042RGpoMjdlRFJXNkpFdzhQOHV3YjFoS1p3WjRGaXF5cXpCSzg1Z3JwNzRuR2NsTXhhRjBhUnYwUVpzQlQyRURzc0g1MA?oc=5",
     "date": "2026-12-16T03:16:33.000Z",
     "summary": "SpaceX reports small fire at Starbase test site in Texas, none injured  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Australia's Westpac warns of rising stress among home and business borrowers - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV0dpMDg5UklrU0lCdk5ZNUhIVy1oM0ZEVkJHZWZHZTM4bWNVU2FGZ3lwaU9tTFBzSEIwUWxIeURpX2ZTdHFvZ1FBVVUyN3o2SmV3bFlBQ2hObmVzbGx5STZqRl9LNDFfMjVrMTVpV3lTM0lEMThQNWRYNU01c1hMWDl1TXpKU2pfVzUyM3pJUl9OVTVCYjFHenpwUEc2RExySE1QeTI2WGdyazhfVm1xYlBrdjNsUU5oYktHbG95c2s?oc=5",
+    "date": "2026-12-16T02:33:20.000Z",
+    "summary": "Australia's Westpac warns of rising stress among home and business borrowers  Reuters"
   },
   {
     "source": "Reuters",
@@ -54,6 +355,13 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
     "date": "2026-12-16T00:55:21.000Z",
     "summary": "Oracle jumps but US stocks close down as energy shares weigh  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Lavrov says other buyers found for shipped Russian diesel - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQnlTaEFmRjdQbllheExKaWRaNWxjb1NqYWFsZkhYOWthOUpTYWhLVlNuU0ZwaU1OZjhXcF9BX1pOWk9BMGtYcUpKTVgzNF81WmxqLXhhTEtDRlJscWJtRm9Cc0JMNWxpakg3dHdPLThGLVhHRDVsdnVCSDlFelczcHdWOFhxdVc5NzBpNWpWV1VvT2VSSmExOTBiam93dW9JZ3F2YjRlRDc?oc=5",
+    "date": "2026-12-16T00:54:04.000Z",
+    "summary": "Lavrov says other buyers found for shipped Russian diesel  Reuters"
   },
   {
     "source": "Reuters",
@@ -91,6 +399,20 @@
     "summary": "Australian shares slide to 3-week low as Westpac warning rattles banks  Reuters"
   },
   {
+    "source": "McKinsey",
+    "title": "Agents need master data management, and it needs them",
+    "link": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+    "date": "2026-12-16T00:00:00.000Z",
+    "summary": "AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized, accessible, and trustworthy."
+  },
+  {
+    "source": "Deloitte",
+    "title": "Check out this job at Deloitte, Analytics and Insights QA Engineer III - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCRW5xQVphaldmdDNiTTRYM25PMThaZEVNVGUtSW5TbzVxV3BUNzlyc0JPUFRuWHhneUp5TGI3N3o4bEMxRHREeXlRV1lyTXd6anBzRDBGWTItMC1zdFByNnhDRklNMG5qV09HaGlqc00?oc=5",
+    "date": "2026-12-15T23:46:12.000Z",
+    "summary": "Check out this job at Deloitte, Analytics and Insights QA Engineer III  Deloitte"
+  },
+  {
     "source": "Reuters",
     "title": "Stellantis factory cuts put US turnaround efforts in focus - Reuters",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnMtc0hfS2hTdkZqSjY5ZS0zR3F3V0x0M18xUjNkVTFITk42T3E3WVhkRVdtSE03VV80Q2RneE1TNXhoaTU1YWZ5VmJBc2NPUHp2YUQzYWpkREJabVZadzFQTkNxVzZJR1cwVnFaa2UydkV5aUpSemtraEg1UWhyNkI3LTN4a1ZFalJxN0o0cURJTFlUSXJWMVZVOXowMDVQUWdRVWE4T0h0M3UxUVRVMGdPcGFkOUdrdXl0SGln?oc=5",
@@ -103,6 +425,13 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFJjTFdyOWc2eVB1WWF6Vjk0MDU1TEg3ZTBKaTRaV3FDY1NFaEF6b0V5YjVhOHlWRTRqYmFZOGJBU3lJUmRDakM5T2U5QktBT0JZX0UtV01IMFpuX0otMHpPcjc4YUNJcEtyeVZ1RmJabm9UYVZfNVJSWkNQTzMxNUxzVGN2SkZ2eE1kc05QM09yd0d5ZDJQZzhjVnVTQ0RXTllVM0l1c2VOR3VQUUhhZXh2cFpyZmZfUW9lcDNVVQ?oc=5",
     "date": "2026-12-15T22:52:11.000Z",
     "summary": "Michigan sues Meta over allegedly profiting from scam advertisements  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Canada's Imperial Oil forecasts higher 2027 output despite weaker crude price outlook - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1pzeUY4ZkpRRjBXXy1pN1NUN2RJazlDQS16Y3VPVWpONW1VbnJCVWJsZUJQMUc3UW5HOVZYZ3Rqa3pJX1JiTUpvOFJ3NkRGbF9hWXRMMU9MaDZGQlZ1S2lYMUhRbUVfMlhYS0JLYWhJbXVBaDl6ZFJJN3NSRG9sQ3I0d0Y0c0FTN19kNFUwdU5iSk9rOXJBdVp5NWYzQU05dlJkb2ZlbFlxbmhmZlNGNg?oc=5",
+    "date": "2026-12-15T22:33:36.000Z",
+    "summary": "Canada's Imperial Oil forecasts higher 2027 output despite weaker crude price outlook  Reuters"
   },
   {
     "source": "Reuters",
@@ -155,6 +484,13 @@
   },
   {
     "source": "Reuters",
+    "title": "Las Vegas showgirl files new lawsuit against Taylor Swift - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3lGNlNScDFlTDRVUUJmWlB0cVdwVHdSWlE1UkpaeWdtQ013VnA1bkgyUENqZklRdmFwb01fVzQtVy16UjkzQlZUSmdvLWpOWlJ4bmZIa3RLd1h3SENCcm9mVEVhd09zbk5Na2haZ25ieWJFMUxPMXZJYlp6N0lnVG5YQ2s2SmtUUHRoMWZlNHF6OUQyYW0weDY2Z2pZMks0cGYydzk3c1lpSmRkVFhV?oc=5",
+    "date": "2026-12-15T18:09:43.000Z",
+    "summary": "Las Vegas showgirl files new lawsuit against Taylor Swift  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "Bank of America, others to pay $408 million to US cities in municipal bonds case - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOajJ4M2FMWDBJMHZhcUJBVTJ5bzB0akZwb0pxSmc2bDNENFBnc3RqbFhHZ2VtQ0NMRnJVZXpkX3U1U1BCQldDREROX2RGMkVPOGMyMGxLMWl5TVdNZjQ1d0piWUczVGF4ZTctVE5WblVvTkJkWWhzendTbFdRVWhja0xMc3ZZeWxsTkVBZGwxOGxaRVQ3TC1MWjBJYWNiTFFKMURBT1ExR0szcERUcnFqYk5iRGxvSWVKZnhF?oc=5",
     "date": "2026-12-15T17:56:33.000Z",
@@ -169,10 +505,24 @@
   },
   {
     "source": "Reuters",
+    "title": "Surging US power demand bolsters gas-to-nuclear strategy - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYjhBN1pKVHBIUzYyQWprWWpLcElvT0hhdTRtWk1xeHNDNDJxR2t1eXNBZkJpYXRJRXR1cVl3RUVZMmlJeW5wS0lHUFhsZVZlTEVRb252dHlKaklkOC1LeXJ6MGRmd3NWbnM1aWVXUFlTSEJrYjNtcUx5LUNEdmM0amtJdWNqUXJJTVVNdzlEVV9NZ1VLME45SVJ1MEZOU0I3aDFrTi1BcEdpaEwxTjNsS3czMjU3QQ?oc=5",
+    "date": "2026-12-15T17:31:10.000Z",
+    "summary": "Surging US power demand bolsters gas-to-nuclear strategy  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries - Reuters",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUlONURYTzhPZUtGcnVQb1JyRTlHeVlmN2VXbDRrMGNpMWUzenVmNUJiN3E2TEFZRzNMb0JaWmx3dGItYXFOWnFLLWxxQ0VPdnVLV2REczZWRU9VSEtkU1BHMkRBUDZyVHo2TTJ1NjFXUGZoZW01WUVra2QwQzd3YVQ1NlJrWEk5MVZySXdFOVpyUUxicFlZZFZhZktnR0JUM3dGNEY2blpOTlN5Q2pSamI4MXE4bVhXdW1LMHN0NktTSzItYm5QUVpSMWY?oc=5",
     "date": "2026-12-15T17:29:57.000Z",
     "summary": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries  Reuters"
+  },
+  {
+    "source": "Deloitte",
+    "title": "Check out this job at Deloitte, Project - Services Associate - Data Preparation and Reporting - Talent Experience and Engagement (Data Visualization) - Hyderabad - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPemlDa0hHUDY3NWhuYkpJNFp0YjR1WmcyUG5hRXVqd0RUYTdaU296bUZvZnFWSDQ1d05acXRubjVubjJ2MjhXeHhsM19CNzUwR25LN3U1Tk9ZOEZ4Y3VFTTZQMURFMTBWRVdNNS1DeDdKWnY2TUhIem4xZzRSdXpJeFBLeU9FaUFYbHlIMVF1XzVPd3lYd1VWbmYwZmszcHVqVkNlN2YxenV5NWc5UzZ4TFB6dV9BWWtPV3puaXQ4THl3dEhFMHdtaXd1YUx4MDJvYUd6a0E1dVVXdkJOeGZvdHo1R3hXby16Nk9KNHN4UFZmRi03alEzU1FLVThKTjliWENVQzAtZWRNdFpESkZ0OHgxRTJNT24yMHVN?oc=5",
+    "date": "2026-12-15T17:18:59.000Z",
+    "summary": "Check out this job at Deloitte, Project - Services Associate - Data Preparation and Reporting - Talent Experience and Engagement (Data Visualization) - Hyderabad  Deloitte"
   },
   {
     "source": "Reuters",
@@ -180,6 +530,13 @@
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVhaYnZTOGl2SnlqNDJKdlNTVkZ4NUdOYzZhQ0VJOTRLZUEweFo4dVd3bGk4ZDBEeGk2QUVZVDA0N1Z4clZOM3llVW1OMFE2MGhnQWNSaHM2N0o2cHFxSTctaFR2ZFk5ZkFLOHU4S0hlWkRGMHhrMjJRMVlWQTh0bFprWFREVVdtUmd4b09hRExwZ3k0dThndk5ZRU9SZWlxSlNHQVdrb0hCdjlpX2lKWHc1UTlXZm5fVTJoMXJsQ05jZw?oc=5",
     "date": "2026-12-15T17:12:27.000Z",
     "summary": "Iran gas shortage hits industrial users as winter home heating demand rises  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "European Commission proposes new recycling rules to boost industry, security - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUlsUDlmRnZtb3lVQlFnMkRuZk9xd1k0OUNvYnFtNUl6VGhRb2U0WWhDRGpnVHhhRnFEY2hpcE1WVHBNbGtUeE9FTHFOUHBublBRaVoxOFc1aFI5QWFuWlhRTE1CUDZfYTFfSGZiek9iNWdyeW1qVzRkRWJrNG1QRTJmVUVudmVtLVU0aC1qT0R3UXZzQ1o2VEhFcWNUSHkyaHR4azdUMjRVT2MxeFZkcURMbVllM1V2TTAzdWxVNURQbFg4eEtnbQ?oc=5",
+    "date": "2026-12-15T17:10:11.000Z",
+    "summary": "European Commission proposes new recycling rules to boost industry, security  Reuters"
   },
   {
     "source": "Reuters",
@@ -250,6 +607,20 @@
     "link": "https://www.forrester.com/blogs/linkedin-still-rules-b2b-social-media-while-ai-is-raising-the-stakes/",
     "date": "2026-12-15T15:55:22.000Z",
     "summary": "LinkedIn dominates B2B social media marketing. That’s hardly surprising. What deserves greater attention is how social media’s role is expanding as AI changes the way buyers discover, evaluate, and validate information about brands. Social media has long helped B2B companies buil"
+  },
+  {
+    "source": "Deloitte",
+    "title": "Data Scientist Project Analytics and Insights Engineer III - TS/SCI with Poly - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbjZZX0ZfT19UM09CblBSWERFQ3lJSGhRc1VSRzRCTlQ3enBlaEx2R01ySFBNbHZ5aWtqWlhoenZNemIzX3NDM2RPeWUzbi00eEFBVUdhWlpmaTdOUnhUSkJLS1lhX09jUGlhWHF5N1d6Uk0tdDctSVoyY2N1ZkUxUjZvZVJ0blVaZkJYYk43MXVtc1N3T0trNmJxZ3J6ckNzYWNXcWg2dDdhb1F1MlJuaXJwdjVqU0xOVEN5RHlHM1hIY1M1QTQ5cWprZHE2U19nS0RxM1VjNmQ4YzNCM2JEUHBGLWpQQQ?oc=5",
+    "date": "2026-12-15T15:31:42.000Z",
+    "summary": "Data Scientist Project Analytics and Insights Engineer III - TS/SCI with Poly  Deloitte"
+  },
+  {
+    "source": "Reuters",
+    "title": "Finnish official sees benefits from Iceye-Avio deal - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZXljdHEyS0ZkVEQtOWFkRWpDdmwxZGs3UkxNLTJVR2xuTnZaWWREQnZnYnhXaENLVkdQcVFqbUxWRF9ZaDc5YlNEM0hIM0Q1OFJJS2RlVmtTMmZyTUtKUkp1MW1SdmlOeFlGNDdWQW52eU1JSVFLMW9IeDM5RE5oM0ppNVVvWVVYbGxObmVkLVZYZWpQZktKYzBwQjlmaGtqUkpZdVl0dGRQYm5WT2c?oc=5",
+    "date": "2026-12-15T15:26:02.000Z",
+    "summary": "Finnish official sees benefits from Iceye-Avio deal  Reuters"
   },
   {
     "source": "HubSpot",
@@ -343,6 +714,13 @@
     "summary": "Military procurement requests rise in Italy under Meloni, watchdog says  Reuters"
   },
   {
+    "source": "Deloitte",
+    "title": "US E-GPS Consulting Services-Senior Data Analyst-RR&F/FD&FC-Core-785281 (JM) - US External Careers - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41dzNwUVBSR1BwTHJCUElmejJxck5NRENYdFlHc3BTTDNlaW9ibmpqR1ZKaGVHeVNEMDNqZl90NmpUVWU0QWdxNnVaR0RWNy1MNEJRSlNaU3otb09tbUpaSkVJMnkxcThPY1Z0LWVqa2hYRm0tZHJCUDJOeWU?oc=5",
+    "date": "2026-12-15T12:46:24.000Z",
+    "summary": "US E-GPS Consulting Services-Senior Data Analyst-RR&F/FD&FC-Core-785281 (JM) - US External Careers  Deloitte"
+  },
+  {
     "source": "Reuters",
     "title": "In Brazil's Amazon, sustainable caiman catch offers model for conservation - Reuters",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOVpJV1A2RHVOQmJiMjRUOGJNc2hVOXJyT2FCZV83U01UY3ZnN3ZCOHV5UW5rTGs2VHZUNVlDcXJmZkphZFota0ZBdWl1T0prQ1dwRjRQN3RlbkpVSFJVc09Gc3l3Y1NFUThsa0dsNXZoazd4TUt0dGRIbTNuY2tIVnJFak5fNnhlNmpPUjZrUmw4NVpmQ3R6Sm9GLUZ4czU4Vk9telB3XzF6ZHNXLTcwbHdzU3FmcGcwMmxJOHFsNA?oc=5",
@@ -378,11 +756,25 @@
     "summary": "In the latest chapter of Meta's Scam Se Bacho initiative, we teamed up with Yuvaa and singer and composer Adnan Sami to turn scam awareness into a musical showdown.\nThe post Meta’s ‘Scam se Bacho’ Goes Musical as Adnan Sami Takes On Adnan Scammy appeared first on Meta Newsroom."
   },
   {
+    "source": "Deloitte",
+    "title": "Choose any option to start the application process for OneStream Lead Analytics and Insights Engineer II Manager - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nYVY2Z190cTlhSVZ0Ykl3SWNSbC16R2NsdGZOdHYxWGNjcWdSWi15UkhZeTVJM0JrbmpDZUlfNklaclNuZnRVVWdOTjJDWXpGTDhMOGltVnc2a2hoSGZyR0ZzNk8taFhBVDRGNGdxWDNDdmZSU2NpbjZQNXg?oc=5",
+    "date": "2026-12-15T11:37:56.000Z",
+    "summary": "Choose any option to start the application process for OneStream Lead Analytics and Insights Engineer II Manager  Deloitte"
+  },
+  {
     "source": "Reuters",
     "title": "French competition watchdog fines Meta €275 million for abusing position in online ad market - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa1lHMGFHd0F2UlZJM25xaDFXcm5fVGZHMFc4ejM1dVFHTlFBS29hOG56bGhEVERGRlR1MnExV2htTUxMQWJWcmdDV0lIdE8ydmRKV29fSGRPSDRmdF9UaFJ0Y2VCdGd0VGFUaDROeWVDRVZmSklpUFJ5Y09acHNWUTBRM3BFcC1CWldHTmUzS25KUVc0dDd1VmdFa3VOLW5tUTdHdmUwUkM2SVJXWXhyd3BKaEhIYTBSekcwMkloYXNEakRWWkRZS0tB?oc=5",
     "date": "2026-12-15T11:30:08.000Z",
     "summary": "French competition watchdog fines Meta €275 million for abusing position in online ad market  Reuters"
+  },
+  {
+    "source": "EY",
+    "title": "Career Experiences HR Business Analyst - Workforce Insights - EY Global Delivery Services Job Details - EY careers",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMEZDNTY3NW1DWmlnNVZwWHlydlljYjlELUlpc2F1WDZ2Z0E3c1djRmJmZEpNNEE4N1c3NFBTVHR1X1VqT0paVE5xWk5oa0Jhc1V4UkJEcnBMeXhPdmZaRzhfc0NvQ1NFVUtfclJ4NlZvc1dNZGtjZTZ3d19vc0VxTUowUG5wdFA2X1lObXdPS2Y1bDBha2dFMFQ1TVJReEJ3cTNIZzVMWHk0cWtJWUllRmtab1dXWGpvS1BTaUJmSThCeHZfTzFSZFJCNk14TTExNVE?oc=5",
+    "date": "2026-12-15T10:57:57.000Z",
+    "summary": "Career Experiences HR Business Analyst - Workforce Insights - EY Global Delivery Services Job Details  EY careers"
   },
   {
     "source": "Reuters",
@@ -404,6 +796,13 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUzY0b0RUQU4yc3l4ZHN6dnVsYXIwdDdSVnBuem1rNTJaQ19uSHh0UUVicUI5OEQtVmk3YVd4R0c5ZVBmSjhrMGNlLTB5VFktSWVvZjRSa1pFT3lLbklYOERNcE9Ed3JJWk9LalRBdElocnJlYnlVcnJRRGRXSWNEY3pwa2NISzlMSko0WWZFUjNqeDlsYlgzazZmS3JjY0xyYTdOcFZKYl8tNTlvMEd6c3VLTzVKMk0tcWMzRTZR?oc=5",
     "date": "2026-12-15T10:31:43.000Z",
     "summary": "EU solar installations plateau in 2026 after decade of expansion, group says  Reuters"
+  },
+  {
+    "source": "Deloitte",
+    "title": "Check out this job at Deloitte, Market Research and Insights - Hyderabad - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTjJXQkFaaXQyMnFBcHZnTXZfYlFxcEZkZi11M3QzRVBxNUMzaVl3Zk04SzFEcTcwd05LbzBpS0MxMThuWEQwd3JVdzhRYVJwZmVGN1hVS1RpdmZKaDc0RFJBOXdQTFVDRGVIYmFqZlZHRG5DSVdkbjY0STM0cFdlMFcxcExtUklfM3BIZ1pNT2NDaVAzMExzWlRnNVVXeDdnekphU3BRZ3BkdDBscVdtV19KZEpab2c?oc=5",
+    "date": "2026-12-15T10:21:41.000Z",
+    "summary": "Check out this job at Deloitte, Market Research and Insights - Hyderabad  Deloitte"
   },
   {
     "source": "Reuters",
@@ -432,6 +831,13 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
     "date": "2026-12-15T09:28:01.000Z",
     "summary": "Oil prices edge lower on surplus concerns, even as Saudi Arabia cuts output  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "China's fossil-fuelled power generation rises in November as hydro weakens - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNnJtQjlYUFhkcWd0QWZCdDlRakFqUlgxVmMyVWZZSm5MWktlSmdYMHZicndzb1ZBU0JNUHBtMEt2eUhYc09RVm9IanUyR19EdGVINzVfd3dsZFJqOGNraUxjb2pXN1B0Y1E0U1QwbzhMWmg5dW4wbElCampocUVXdUZyWUkyajhYV2hCZ1gtTFl0Wlo5Yi1zRURINmY3SVNTUUpWV2dyUmxCQ2Fzci1xa1dPWFZlUWlIQXRJ?oc=5",
+    "date": "2026-12-15T09:18:24.000Z",
+    "summary": "China's fossil-fuelled power generation rises in November as hydro weakens  Reuters"
   },
   {
     "source": "Gartner",
@@ -476,6 +882,20 @@
     "summary": "Sales Manager, LE/GE, GTS - Education in Remote, California, United States of America  Gartner Careers"
   },
   {
+    "source": "Deloitte",
+    "title": "Check out this job at Deloitte, Finance Ops - OTC- FTH - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc0YwV0VRYjVCckVXYjU1NVE3Zm1nUUZGNmQ5WjVOcFM4bmkzWHVaRnlzblpUQTEzTlFVQU9IMjdlN3J6emVmeFN4bGlqSVNQWXFlWlRWTmRja3owaVdqdWhFRU1jdUR4R1lHalZkdHBSWUF5eGFGS3ZQM2FJZ2dHclNrUTNtVDdTU3hIWlhnV3pLOFFJS0l6MkpQV3AwbmdTaUQ3ZHpvenYyeFZLXy1jVg?oc=5",
+    "date": "2026-12-15T09:07:32.000Z",
+    "summary": "Check out this job at Deloitte, Finance Ops - OTC- FTH  Deloitte"
+  },
+  {
+    "source": "Deloitte",
+    "title": "Associate, Analytics and Insights - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYmV3UHMtd2tSalNiazJuOXBacV81dkt2UzZPLXpVOXB2dld3UDJuTnFYRWVlcmhoNHV4bTcycmFxMm13UUZpZVpnclNNR19nbldrNTY2Y0g3QVhuNHJlbTRfUFFuejY1V0lIWWFoRnp3YzRsUG52ZjAxQ3FwQnpseTFvaGpZUjhkMGIwdmVBN0psWkM4QXlXbnlLY2QxcG05b0g5b0dJZWV4WEVlMHA2am81VQ?oc=5",
+    "date": "2026-12-15T08:53:32.000Z",
+    "summary": "Associate, Analytics and Insights  Deloitte"
+  },
+  {
     "source": "Gartner",
     "title": "Gartner Analyzes AI Capabilities of the World’s Most Influential AI Frontier Model Vendors - Gartner",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSC1hdUN3dTBxZFhUdUpfNUhRODhLR3NPVGxyUFZ0M2dGcG9qR0RDLTNBUWo0UGZoNlZDcXEycjR2cHZHSE5seGxGbTY4eHk4UE55emFWYVdMQ1Yzakk5QThhMF81bjlnd1BYdGxBM0NGMzQwV2M4Q01meHdmR3ktcjA1MWJMUElpQ3h4LXI2MlhLREo1Nk5VUmZpa253M2wxTGRyUkwxVjZaQVRzTXpBNXlQeFZ6dFBPVF91Tmx1OXQxZzlqVU1hQm9FODZvajk4RmUwdzE0aFJBdS1FWEgwMlhjbElRdw?oc=5",
@@ -490,11 +910,25 @@
     "summary": "Tails of two planes collide on ground at New York's JFK airport; three people slightly hurt  Reuters"
   },
   {
+    "source": "Deloitte",
+    "title": "Check out this job at Deloitte, Hyperion ArCS - Analyst - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWXhELXpMaDJMVGxsZWo1OWp5SXR0bU1WS0hqTENvVS1xdGR2YmE5Tl9HWlR1c3h2dXV5LVZqWmliTE5ibVVnU2FtNkJUUldXMWxQNVNwZi0xNUhWbjRHTXV3c3pzZTZBWUJ5ZEdBWXZ3TkFCVGtaeGZqcXRVTEJjVlJDdzlDamczSk5HYXRXeDlFWlVuMWtvS2haaDl5bFE?oc=5",
+    "date": "2026-12-15T08:15:27.000Z",
+    "summary": "Check out this job at Deloitte, Hyperion ArCS - Analyst  Deloitte"
+  },
+  {
     "source": "Reuters",
     "title": "Italian data centre prepares for hackers as Europe builds digital euro - Reuters",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmtKREk3VkhCbHpYMGI2NFFSQ1pEcGRnZ3JJRVQtUXhnb1ZHWmNFVWdHblNlRnByR3hkQ3Z5VHFGdllxZEpIaWFtR1JFWGpMN3E2WDVuVEh5RHdGdzZTcXZ0NzNLYXhWamI1OGdMc0JHdF82SlY4ZjBFTG1UNlBIWTQ5bHpnazk5RTVfdnBudlN1OXBlX0pCSElfUWtJWTZmcjhXUVpSSG1wTjBqdVNOUGFGUGZIM1E?oc=5",
     "date": "2026-12-15T08:10:08.000Z",
     "summary": "Italian data centre prepares for hackers as Europe builds digital euro  Reuters"
+  },
+  {
+    "source": "Deloitte",
+    "title": "Media Insights Pro: Media processing automation platform for government - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZG93U19qWG5HRDZVX0xsZVpuallNZDVoc2xfTVJFVDZSTHBHclQwY0NVQS1DUEwtRGJiVXZRNGNKY05XNmR2eWVXcEJIUlJkblAxTGJNWUs2UUF1bTB2ME1CRDJIWmFnUzh5MkI5Q1BYVEkwU3FMR0ZKVkE1eWdfODk4bEc3emd1Zi0taUkwUnlLLTNpVDlkUU4tZ3lkZU1tSWd3LVlnanZERW12ckdNdHB1cFFaYnlLN2NjRHd6Wnd5bGcxalBCV29fOG8tNmszVnFQdENn?oc=5",
+    "date": "2026-12-15T08:09:37.000Z",
+    "summary": "Media Insights Pro: Media processing automation platform for government  Deloitte"
   },
   {
     "source": "Gartner",
@@ -523,6 +957,13 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5",
     "date": "2026-12-15T07:45:13.000Z",
     "summary": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp  Reuters"
+  },
+  {
+    "source": "Deloitte",
+    "title": "Check out this job at Deloitte, Human Capital - Total Rewards Benefits Operate- Consulant - Deloitte",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY1NYbmZFYTJrc3o5VlJVWGl1WUtGTHZCY3VOeUlkTTBPOHZXZzFFRTV1REdaZ2RJaFdsVkZvdkdYMjVDbWU2b3VMTXY3OGJ1Wi12Ukl0QWQ3NWNrUkN3Z2xQckx5Z0w4b1VGOE5qMmlURWdXRzBORXF2QTJrOTlNWlIwWE0zNjFJbFNRWmhIcFB3Y3E1QVRzQjRVbXpMazlxWXE3UHJVVWtCUEdVT0diYkJUYUU3NEEyNF9mVEZ4S0NFZkROeHc?oc=5",
+    "date": "2026-12-15T07:37:25.000Z",
+    "summary": "Check out this job at Deloitte, Human Capital - Total Rewards Benefits Operate- Consulant  Deloitte"
   },
   {
     "source": "LinkedIn Marketing",
