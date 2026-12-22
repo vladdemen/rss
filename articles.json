@@ -1,10 +1,94 @@
 [
   {
+    "source": "Forrester",
+    "title": "Amazon’s Instinct Deal Exposes The Line Between Shopping And Buying",
+    "link": "https://www.forrester.com/blogs/amazons-instinct-deal-exposes-the-line-between-shopping-and-buying/",
+    "date": "2026-12-22T20:18:06.000Z",
+    "summary": "Amazon is partnering with personal AI assistant Instinct, allowing it to recommend products from Amazon’s catalog to US shoppers. Learn more."
+  },
+  {
+    "source": "Nielsen",
+    "title": "Broadcast Gains Ad Supported Viewing Share in Q3 2026 With Likely Assist From World Cup - Nielsen",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNWNhd1A1X19TVldMaFoxZjF2NFFfQnNSUC1EOFJEcVM5Y3RiVFd3UWU2U1Zic3lJck1wb1d2RTFha0VYelVjNFMtbWJPTXRoa2QtUDlvM2tjcUd5ZEEtaGhaMC1QOXgtaDRwaEZmdlJiWGlUY1NzOGJPU25BZXJsYmphZ1llZDFvNy1iY1BsbzlCSFZaRXdxNnhybGxMTmhnaHZPdFp6YnZfX3hmemVvVlFfZHlMV3BWTjhWaHA0TTlwTWVxZGZsMw?oc=5",
+    "date": "2026-12-22T20:05:41.000Z",
+    "summary": "Broadcast Gains Ad Supported Viewing Share in Q3 2026 With Likely Assist From World Cup  Nielsen"
+  },
+  {
+    "source": "Reuters",
+    "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
+    "date": "2026-12-22T19:35:37.000Z",
+    "summary": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5",
+    "date": "2026-12-22T19:31:53.000Z",
+    "summary": "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "In Russia's frozen far east, it's business as usual for couriers and locals - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRTZqQWEzTjBHOEV5b3YxOU9RNVNlZ25nVnRTUE9odXFlY2xEVUs3VDBxd0F0blhpYWVGeVNnM0FjNFl0Z01Db1hCcjFoUzFxazJ5VWJESGxuSXVwZkQxTzVaWkRZRzF4NzBaeHFEd2hfMG9XMzRYQW44TFZjZlh2Z0kyWXhkOEF6Yk5SMnpVVEJNLTlpVW5POU5qU3BpV0dTanQtUWdmM1dKV19vMmV6Y3JjeFFkQQ?oc=5",
+    "date": "2026-12-22T18:52:58.000Z",
+    "summary": "In Russia's frozen far east, it's business as usual for couriers and locals  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+    "date": "2026-12-22T18:40:48.000Z",
+    "summary": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "European shares extend winning streak to four sessions as autos offset tech drag - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZktXeHZCSEpyT05XOFRRWjNJZm12OEktLTNOcFVXaVZMNmZWYzJHYVA3b3gwdzFtTEFDZ21WTFJuWHE3YjZZWTlWWWN5REVhR01famNYbWpENExUbVJCd3dXVnJOb0FTOFE4LWRrU0h1NF9GaFVTSFdTQk9vOXV6Z1dEUEYwYXNzQ21lWDFhQjg2RzRQb2ZEa1B2aTZOUzhQdmpucjc2eEFCQzlPNVZKa2dsRUw0aVhONEI4?oc=5",
+    "date": "2026-12-22T17:56:58.000Z",
+    "summary": "European shares extend winning streak to four sessions as autos offset tech drag  Reuters"
+  },
+  {
+    "source": "Bain",
+    "title": "2026 in Charts: How Data Told the AI Story - Bain & Company",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaE5QZWdxcVFocXNQazhUYWEtTGNPb2x0dDRoSGFPRGJGV2NVQmM0RUt0b0N2RWh3MER5S1hEMVdIRlRKY2Z5bC1WYWFQaG5OY250S1BYaW1nRTRrZFl1bmh4Z0VvZTBQY1BKaEVWMkZKTGpIUjl1bWZIZE92cTJ2OElkMzZjZWNvb1d4TA?oc=5",
+    "date": "2026-12-22T17:31:11.000Z",
+    "summary": "2026 in Charts: How Data Told the AI Story  Bain & Company"
+  },
+  {
+    "source": "Reuters",
+    "title": "Shell to sell Silicon Ranch stake to Apollo Global for $1.46 billion - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOak5XODJ4NUxja2lfSEswYmJyWFQxcnN1eUU2WGJEcTFLX2l1SzRSa0ZNbmlpUXpXY0Z5SnpzS19aLVl6NGFaNFdRcHJiM3g4UElQOTZfcjJlR0x2SDk0dncyOVJFMnhJM0RFOFNLeTBVZVdPd2ZPVlpRdGZkQnJSZHM1aEZPQmhNd1gzUGE0b1pBZkdDN2NrYTg5Y09Qb211ZWZGRjRabmh3NW0w?oc=5",
+    "date": "2026-12-22T17:10:00.000Z",
+    "summary": "Shell to sell Silicon Ranch stake to Apollo Global for $1.46 billion  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Santander reduces proposed job cuts at tech unit to 1,730, union says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcXJNWEVoaGYya18zLVZuZ2xOWnprdXREcVVZZzFveC1TYnBDQVNvQnp5Q1JxU0hoQzJtMkRUM2ZycjVOc2RRc3dOTjE1UFFvaGhyZGotNEF0V2tJSG45S2UzUFQzUHNDaWYyeEFLTGlqSk5YWHg0TVhPUllSMWlvd0hpZUZ3RWNYRFVvZ3lmbmFwSFVFaHFSRlBzSkk3dlJwY3NjRTdoQ1M2SF9kcWRqelNrNk9BSnhHS2JKRA?oc=5",
+    "date": "2026-12-22T16:14:27.000Z",
+    "summary": "Santander reduces proposed job cuts at tech unit to 1,730, union says  Reuters"
+  },
+  {
     "source": "Reuters",
     "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
     "date": "2026-12-22T16:00:49.000Z",
     "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWm1WdGw1bF9CTnE0YXJKaXVKVFNVbmJyVzFYUElkNmxMajlvYW9wRXZfT3dhSEVtWkZGMTJQdkJpc2hXYnhwSnh3QUNOMG9mbEtCaVFDekF0MGZXbjA5RC1NM0hTODBmeDdrRHBkZ0Rta1pVY042b0cwYzBWRGFEaHh4cTVkN3lqWHdRWnZSeEpYZi1iS09IZUFiTXFxUldyWDNFMkxtQjZ5aDY5YzdtVXFGN2FFOVIzRWYySXZHd0tiTGVPS2hacXhB?oc=5",
+    "date": "2026-12-22T15:38:30.000Z",
+    "summary": "FAA to convene meeting to cut flights at San Diego airport, citing congestion  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw?oc=5",
+    "date": "2026-12-22T15:38:17.000Z",
+    "summary": "Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call  Reuters"
   },
   {
     "source": "Reuters",
@@ -47,6 +131,13 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVJuZ1dnejJlT1NvU2RMZ25COFFPcmpTcGJrRWR3cE9WbS1fcjRxd2FOTmdacGVlaEJBb3QzajFXQWxEbUxoOVlta0tialF5aWN6NVBUU2lnaTJuSzh1VlBVdXpGYXM2QWhXZ2hHUV9wT2R2Qm8zRUl1QWduNm56TzhLLWxBbkpHQVNPS1U2Skd2T0hyQy1uck1lZFhlZzByamhLbmtmUVpZUnZKQlYydQ?oc=5",
     "date": "2026-12-22T14:11:37.000Z",
     "summary": "China's foreign minister urges EU to view Beijing as partner, not rival  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "US car buyers paid record prices in December, JD Power says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLThJNU4teDR1T0ZUMjdaQUlmMlUyZ1Q5VjlmdXFEd2NqQzZVZURKbjVZbHlpUmJVNUdnRml0b2lPbUZadTUtN0Y5RUNXdmhGR015V2x4MTlteUFLT0xFeFMtUWZWV2F6V0xCVGI5WS1ZOFNWT0prRTYwbkIwSVo3QjZLMHZiNDQ4ZGI3WEtvVURuZ1Rsb0d5MENpcVlaNi1jaXlJcTVSYzBvYUREbVhVX2hjVVhnbDRHZ1lfZGhR?oc=5",
+    "date": "2026-12-22T14:05:23.000Z",
+    "summary": "US car buyers paid record prices in December, JD Power says  Reuters"
   },
   {
     "source": "Reuters",
@@ -99,10 +190,24 @@
   },
   {
     "source": "Reuters",
+    "title": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZkdiaXFUZFhaMzJyakdfLTktVEt6QnFINm1mMWx3SUlRYjl5T0pTTWdKNkpEd3ZKYnhmY2ZDM0c0Z0hmVElwMDREWEtpV2hBVlYxWGNwcFdfQ19lVnZsQUNNTnpYOTQ1VHFZTi1pdjZEcUpvbHo0OTE5RHhwcTE0dUl0WkxvU1BYclR6S29EeDlyU3ZVNEY3cUQyU1VzcWlCaDFyY3UtbTljb0kxOWZ5SDFvV2djYWZ4NTJKekNSUE5Da0JJRVFUYWxJREEzTWZaVklycHBQTmVLR1k?oc=5",
+    "date": "2026-12-22T11:01:46.000Z",
+    "summary": "Stellantis raises cash with $228 million sale of Argentina copper stake to Rio Tinto  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "EXCLUSIVE: Italy widens VAT crackdown to Spotify, TikTok and Google - Reuters",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUndCQlpBbXExUC0zVjJYQS1tU01yUjVMWnZYYlFSVWYtQTdDUTkyMDFnWFJ3bHZyS0NFanM1YlZBb3MxZElfbmpENUVXRUtKYWNsREc0eUpSTEFUbkVYQXlJeDItRTJaZkRYLUxLVVpNSm8xdDNJN3ZFaW8tR3pQQVI1RG1YdHNseVdqbnV3WWZBTFBjRF9ZVl8wSFdpRFNzNElMT1dWOA?oc=5",
     "date": "2026-12-22T10:50:02.000Z",
     "summary": "EXCLUSIVE: Italy widens VAT crackdown to Spotify, TikTok and Google  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "South African rand weakens ahead of US inflation data - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2dZU2FKS244U21iaHpkN3FWX1d3UmROTUNFU3BDaGE4OGV6SlphLXhoMjkzUW5VcmZ2MFoxcmdhM1JGYkZEaF9GZnpCbzYwZlBsRnpIaVpfOWVnQ0dYTmZBR1dCQTZ1ODM4YzIzS0dYN2x5RndadS1MRFF4ZU44cGxtX1V1WTl6SmtaWGpmeHpZLVZERXRXN1BKR1pLb0FoSko1YTRNVHJHc1BHVWhOY2pCSQ?oc=5",
+    "date": "2026-12-22T10:16:33.000Z",
+    "summary": "South African rand weakens ahead of US inflation data  Reuters"
   },
   {
     "source": "Reuters",
@@ -169,6 +274,13 @@
   },
   {
     "source": "Reuters",
+    "title": "AstraZeneca scraps development of experimental cancer drug volrustomig - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN3oyNDdLYlRjSzVMM2FDdGExcTJNMXcxNG40WU5ITTJqVFowd203Njh3bjM1SGg0U3NLMUQ4VlBleVdXakZhRG1qUVVzY1J3cm92WTlQSkxhSVhsWU44dFVIYjh0M2E3Vi1GMmxMWTlYVkZoeDRWeGprSVVCbDMzZ3JOYUpUNnY2b3dndm5nNHdyYng3bHJ3dkNsMlBhMkFHX1RzV0tWMjE3cmpFSDlPZTdwblIyNnNHT0otNk9NejVwN2NGOU10X0c5bnAyY25CTzN3Umt3?oc=5",
+    "date": "2026-12-22T07:19:07.000Z",
+    "summary": "AstraZeneca scraps development of experimental cancer drug volrustomig  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "Italy cybersecurity agency warns of heightened risk of attacks over holidays - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPXzVOMjlSU0dBcTJzcHBrQ1dxdjU5SHhtUDB5aTJEZ2R1V1FmdmE0dVEzSkEyeUdvdGpyTGFkamlYYVJMRXBYS2RUaEF2bDVQX1c3SlJ2RDh3Sl85V0Q0S3RQZDRjUG1XM2QwdzZhNHNSbDIwRlVDM1N5QkI4RFNGNGRaX0lER3djVWw5NEFIQ2VEcURUelJhTDdMMllGT3BRbnBZaURYUm04aExwR1prNkZzYy1fc2t0?oc=5",
     "date": "2026-12-22T07:17:23.000Z",
@@ -180,6 +292,13 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmlUbzNwYVJMX0VsSk5sT2pfMnRHcWwzZ2VDbzRGaC15alNFSk4zbnNMR0ZOTzEzVlBFLXdGVmlleV9Lc3hHeHJjdjZiSmprb0Rpd3R1b2Y3eFlKTFd4U2NfVTFkTk9HanZEdkd0azlkTXdxMGlScFdoYkZpVGx6UEtSQllCLUNjY3FlU1g0MlhzbFJ3dGEyUTlBZWZ1ZVRnVmkzWVFOU2R0WHBJWjQtTWFVREJUdw?oc=5",
     "date": "2026-12-22T05:49:50.000Z",
     "summary": "Nike ends lifetime contract with NBA star Kevin Durant  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVFXOEp5RWUzT3N1Y2hnb0xYclI4SThIaTVyVzBjdHJ5SEhyLTZ4NjhFNmJ4UGxrdm9hZG94ejl0Umg1SUM4dzdTRzZfNWE3S29ScGRQaWR3bkhHNWpHY0FWX2JpM2VTcVUtZFFDYVlkT3VTdXBldnpBSTFWS0h3U1l2UDh3MW10eU9tNVdHZk5LUGJMemJVQnlwdy1ZN0RtY05tazhoWlBIY2hla2YtYkFRZEZjc3M?oc=5",
+    "date": "2026-12-22T05:24:26.000Z",
+    "summary": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says  Reuters"
   },
   {
     "source": "Reuters",
