@@ -1,5 +1,40 @@
 [
   {
+    "source": "HubSpot",
+    "title": "How campaign management improves marketing ROI",
+    "link": "https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi",
+    "date": "2026-12-24T01:35:02.000Z",
+    "summary": "When leadership asks which marketing campaigns deserve more funding, marketers need to account for more than clicks and leads. They need to know what each campaign costs and what it contributes to the business. Campaign management helps improve marketing ROI by connecting campaig"
+  },
+  {
+    "source": "HubSpot",
+    "title": "Streamline marketing operations workflows in HubSpot",
+    "link": "https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows",
+    "date": "2026-12-24T01:15:01.000Z",
+    "summary": "Repeatable workflows are what make marketing campaigns run reliably. Without them, campaign requests arrive in Slack threads, assets sit in shared drives, and leads reach sales without the context needed to follow up."
+  },
+  {
+    "source": "Reuters",
+    "title": "South America battles deadly floods as El Niño threatens more heavy rain - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdENIZ3pjdVBTMmM1N2J5VUdkcXNxZWxTYlFvX3VWV3JuX1FSbTd1TndtWFNGRFVXcHEyaXRLZlRfS3pOMTlDYllxWkpaRlhKbTZCeXNheXowa3ppT1E3UTduSTZaS01Vd2EyYnNaa2dtVjB1WS1SZEJIQko0RTlMNnowS21QTDRZS3FveEFsRnhPUnFPSDBlVjcwWnozNzEwTmZfdjFHTkNpWkFSbVFfajlUdkg3d3V2amppcjJ3U25EdDQ?oc=5",
+    "date": "2026-12-23T23:47:56.000Z",
+    "summary": "South America battles deadly floods as El Niño threatens more heavy rain  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThsSnpnUlVnZFBTbnpwLXpLMFBpU1F2LWthdkJWbGJIRXV4cFZ5R2thRzdUUnRwU1NudEc5MmNlLTBzcjVaZ3B3RXgyM0JZUWJWTXpsLURwLTF2aTZkZTMwMTNuLWg0bFFMR2ZfU3hsdTFzTE1XVTNhTHZzWU1aUGZoMkh2dlplZEVnVDNEX0JSSjMtLXRyMkVkVkpSUjJxZ0dIRHhvU01Ha09DWkMzaW1IWjlsSG5HOTlqRC1tYw?oc=5",
+    "date": "2026-12-23T23:43:20.000Z",
+    "summary": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+    "date": "2026-12-23T23:39:48.000Z",
+    "summary": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated  Reuters"
+  },
+  {
     "source": "Reuters",
     "title": "US weekly jobless claims unchanged at historically low levels - Reuters",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWk2a3h6T2FfLUVOMlVrOGpqY0VRSWVQMkFINXBaZm54bFFmUzZsc0JtOVV0Qi1PNXBocVVxOERIVjVpang4NlNYRDhqMWhmdGh1N0IwWkl3eWlOdjl4Mm9mUDB4bkY1bXpKdlRLam9BVURtZHVEeWJIbGtwcHk3alQzd0dCR2d5X0NlSjR5dEFhSVRMUTUwNEhBOG9Md21YWV9MOC1R?oc=5",
@@ -43,10 +78,24 @@
   },
   {
     "source": "Reuters",
+    "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVJaWkQ4Njh4ZUpDMWc2dk02XzJpbjRqVFhPQkpIeGJXc0JCcldfWm5XRzQ5WXpiaGIxUTJfNklZMHhaakFkYXJsQW9nZ1IwemktTG9xWFhxS2E2eW5OUzRKNmtZZHpPUU9NNW5GYzVmbEt5R3owUkdmZTgweGxZOS1mQmc0ekYxVzl3MngzcGhYRExjQ3pwa21FaUVCS1hwQ1JSZTVPTHpIWldfVFhXM3ZUS1ZnM2ZiWUVlUDRyb2lFT01UYWRoSA?oc=5",
+    "date": "2026-12-23T18:02:20.000Z",
+    "summary": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "UK stocks rise as banks rally; Imperial Brands surge - Reuters",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmVGcDU5dm5ha1J2SkJlbE5TY3JWY1QzN0w4N1ZxdVVsdkl5RXdpUDl5VXZPbDdWU1lWUjNOc0p6Y0NBemtQamJzNGRGNWdpcDUtX28xdDkxM1Y0NUtERVhyN3BoOUQ0VDZ3R2VsM29GNlBVRHo4cWZNdHZyTHlyMDRwRks2eDlMMzliX29aeEZQS1NHYVZvcGRyRQ?oc=5",
     "date": "2026-12-23T17:47:03.000Z",
     "summary": "UK stocks rise as banks rally; Imperial Brands surge  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "German regulator to charge grid fees for certain storage, solar operators - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTBXTkM3WEZxWDNkblBlRzhPYUdIb0pPYjhVRE92TWtkcFYwQjJkNUpQWDBSbkNEQThCMHF5M2lsVGxjQzQxYnptUEpqTmRCSjZPSkh6aFZaaV9iQWxMQktrSjNQUTdvZXpVYktzaXIxT25NR0JhdEk3Unc5TmFWRlV0OGF1U3Q5eE5aN1lweDU0Zk10OV9nV19xYnUwM1luaGIzZVFoeDBieTNYMTF3emM3TjZpLW9P?oc=5",
+    "date": "2026-12-23T17:07:53.000Z",
+    "summary": "German regulator to charge grid fees for certain storage, solar operators  Reuters"
   },
   {
     "source": "YouTube Blog",
@@ -96,6 +145,13 @@
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObmRVdUlORVlxWHcwLWNGSWVzLUVNcVdBSDFhZE4wMS1FblFxaHJwbmZJazFvWnBQbVZUNmp6MzBoN0xINVJlaWdRSGNfMVUzUGlESTBnN3RRTXFON0VWN2xkRlhuVUNMTmIzWVFZVllXMlgwZlg1UnVYSTRGX3lUUUxQZ0h5aG4tcm9ueA?oc=5",
     "date": "2026-12-23T14:47:39.000Z",
     "summary": "TD- PM or PMO Senior -US Job Details  EY careers"
+  },
+  {
+    "source": "Reuters",
+    "title": "Australia's Perpetual faces KKR lawsuit over scrapped A$2.2 billion deal - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzJKakhyUTlTZW01amtjb3UySTlwVG1ZRkdFV3lRVFBnV3hkYUs0Q0hJMU1vWjdZQjNta0RteVJqR1NuWkVxbGl3ei1MZHJGRUV2MzB5ZEJZWDYxZHhFOFBmVThqSG9mTlRVVXRKanV5b2Zqa29hN1otOTVBdDlkSTE0U0YycVo3WDVta3Y2UUxWemRCSThXVVFXQy1RTTNLVXlrVVJYcVc2YjJwREdnZmFPVlpkMnFHNTlFVGhYOHd2Znc?oc=5",
+    "date": "2026-12-23T14:37:43.000Z",
+    "summary": "Australia's Perpetual faces KKR lawsuit over scrapped A$2.2 billion deal  Reuters"
   },
   {
     "source": "Reuters",
@@ -337,6 +393,13 @@
   },
   {
     "source": "Reuters",
+    "title": "Petrobras extends evaluation period for its 2026 diesel and gasoline strategy - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2xYSUJiWEVKNGl0SWdPeHp5MDE5bzR6YkJUbXdhUlFNTHYyMlI4TEdadjZzcFctX041aUJVNDNVTE1ZcW5EOGFGelFjMmJrc1Vra0UyMTNPVEdEb0JOdURMNHMzLUpCNzc1d2I0OUR5bEVFMExYYm5BZzV5V0ZKNEg4YzAwNGoteXhKendrdEZUakR5cHNobS1KTXU5bzJsS3YyNVZOanlwRWZzcU4wVEg0QmhlUWE3bnQ4RjFB?oc=5",
+    "date": "2026-12-22T22:22:15.000Z",
+    "summary": "Petrobras extends evaluation period for its 2026 diesel and gasoline strategy  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "Bitcoin rises 6% to $47,580 - Reuters",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
     "date": "2026-12-22T22:11:43.000Z",
@@ -355,6 +418,13 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRG5wMVVGYUZ4WTV4c0ZrSHpSVjJKeWlqTGxDbGVXNzNVS2VZT1lXRTZuWjJFSldSSDA4X0N5ek0xTVh5SEk0RS10OEgwS2dOQ1dheXUyLWpZTHJ2X3pqRGwybXZqc2RLcFFiMTdDWV9ISXdiU1Q1R3JyMFp6bU4tb3gyMTQ1LXlzTmF0U2NKQVl2eElBVFBCc0dlWGdqUWlKMm1LeGRJcUhrcDYxV0g5bXU2RkVDaExiQ3NfWUFfSDlRMGpDXzBfYmp3?oc=5",
     "date": "2026-12-22T20:50:48.000Z",
     "summary": "Zillow must face lawsuit alleging it steered homebuyers to its mortgage business  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Elliott targets Amrize as analysts weigh potential roofing spinoff - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX0lzREtwODJxeW1ycGREWTJjSjFKSWtvNk83Z0pjSVlLY2hhUmZrVEw0STZvbHVsOElJYjNKTEVIQmtOWXFYNGF1RjZ1TGRLYVR4X3hhbXJ1LVBxYURSZmVRZ0tMekJLYWZYYVBLcDNmQmdSMjhoZm12blpMNkVqMUpkZEhIT0ttTHBRWjJ0OEZieE1qMFo5SDM1YjBXbnpRQkNOMmpvRk9kUUtNUUpKazlTUQ?oc=5",
+    "date": "2026-12-22T20:39:54.000Z",
+    "summary": "Elliott targets Amrize as analysts weigh potential roofing spinoff  Reuters"
   },
   {
     "source": "Reuters",
