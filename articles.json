@@ -1,10 +1,213 @@
 [
   {
     "source": "Reuters",
+    "title": "Russian drivers face the price of Ukraine drone strikes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQm03S2VzT3VvTVRPN3lYN0lfNTgzVnhDVFhMMEZuY1FWRmJPakplMWE4ejdUNkdaYU9yZ0Z6VHBZZEU2eFZxQWp0Qng3UlJDakcxWm1lZ2lxX2NLQUVYZGFUZUJRZWxjb1VFZ0dxQ3FlM3ltVVdXRTgwUDZwd0p5VFFEZVdDWkNVR2VGMnROZzJqNWMwbFZ1UXhzMm1nZnV2X1E?oc=5",
+    "date": "2026-12-30T15:57:18.000Z",
+    "summary": "Russian drivers face the price of Ukraine drone strikes  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Meta drops appeal against €25 million fine for Italy election data collection - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5",
+    "date": "2026-12-30T15:35:57.000Z",
+    "summary": "Meta drops appeal against €25 million fine for Italy election data collection  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "What we know about the hack that hit Google's AI models - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
+    "date": "2026-12-30T15:27:29.000Z",
+    "summary": "What we know about the hack that hit Google's AI models  Reuters"
+  },
+  {
+    "source": "HubSpot",
+    "title": "Model Context Protocol: How it connects AI to your CRM",
+    "link": "https://blog.hubspot.com/marketing/model-context-protocol",
+    "date": "2026-12-30T14:50:02.000Z",
+    "summary": "Model Context Protocol (MCP) is an open standard that connects AI assistants to approved tools and data sources, such as customer relationship management (CRM) software. Instead of copying CRM data into a chat, a marketer can ask an AI assistant to retrieve information or make su"
+  },
+  {
+    "source": "Reuters",
+    "title": "SNAPSHOT S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+    "date": "2026-12-30T14:35:19.000Z",
+    "summary": "SNAPSHOT S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes  Reuters"
+  },
+  {
+    "source": "HubSpot",
+    "title": "How to measure ChatGPT referral traffic in HubSpot",
+    "link": "https://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic",
+    "date": "2026-12-30T14:35:02.000Z",
+    "summary": "HubSpot lets marketers measure ChatGPT referral traffic by identifying visits from the answer engine. On eligible plans, attribution reporting can also help marketers connect tracked interactions to contacts, deals, and revenue."
+  },
+  {
+    "source": "Reuters",
+    "title": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUF4d3FwdkZNaElnNTNibEFDcXVXMG5Yc2hhd0tlZlZiU0dTN3NzNTRENHlLNzhDM0tzUWk4QkhRaVpNZWlzcUllRHpvUW03Q1lvZEd5MW9sd1FMMV9rcGR1REdCUjIweEJJTkpkNEpKdGFTbnZEd1NuQjRZUFZJMDNTRE1uaWYyN3FQRHhfbFBQQ2c0V1BHaE1YUGZ5V3JHQTEyaVVLYVRSYWpHVTNTcjAtTTg2NmY4?oc=5",
+    "date": "2026-12-30T14:13:48.000Z",
+    "summary": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Reckitt to pay up to $425 million to settle over 15,000 US baby formula claims - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWpBMHBEN2tkZlVuSk9DUTk5WGpzRWlfbm9ZUnpPQzRCNUp2MEtmSzJveFVsOVV3c0p0YnRza1Z1SjZjcF85Q21CUklrZVVDZkJEVmpDMUwtTE9tYUN0NkZkanV4QUJDSF9DVkFCMzM3d19Nb2pTZXZoSGdhQ3JkQS1zTXpXdHBRUUx3TFo2a1V5bFlqR1B4d3g2X2JwZVhUNm1ZMHpnZWhoeHZDcHktMGV1X2lpZw?oc=5",
+    "date": "2026-12-30T13:57:24.000Z",
+    "summary": "Reckitt to pay up to $425 million to settle over 15,000 US baby formula claims  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Vietnam police find 13 caged tigers in wildlife raids - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcFdqYVlEck5wQ3h4Z3RFbkJ1em5YMXYxZjBNNDVKX0hRSE1iMTNLODAxVEVBNkJieGx3Zl9abHB0TGJIajE2R3FUMmhJYXE2VkdPT1R6YVY1MEVEVFJlbFpJYzRIQXNiRUdxcmVYdDdxNWpPWmFscFctQVFMZVNqSHhSNHJCNzVvTE1raDBaSE5rSU9mZTJRMm9IXzhtRHkxcHFCeTVPdmpvUTg?oc=5",
+    "date": "2026-12-30T13:33:56.000Z",
+    "summary": "Vietnam police find 13 caged tigers in wildlife raids  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Santos goalkeeper Diogenes found dead after speedboat accident - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGhnUHRKOVg5d1VhOWtnbkFkY2IzWGczR1BSaE5zNzlYdWZydXpJd3l0OE1ncWpEbmFHcnltb0lFZ09yaExEMmRBTUw5TGY1T2JsemhwWGI0dEJlcUhJUFJleWhGVXhVX1VGVFczcWR3elg1ajBCNVdvdnZ4RVBObGVHU19HMVlXVWNOTXVlUFg5d1h6aDlzRlV6QlhQQlN3NnVVLXBXLXhGTjE4WHZOWHJ3?oc=5",
+    "date": "2026-12-30T12:59:02.000Z",
+    "summary": "Santos goalkeeper Diogenes found dead after speedboat accident  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Investors eye space as extension of AI infrastructure bets​ - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5",
+    "date": "2026-12-30T12:03:24.000Z",
+    "summary": "Investors eye space as extension of AI infrastructure bets​  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb0h6WnBGN21VcUttZGc3QzdWSUVnSlZZR3VaTThBUEt5Y284U2hidzNoblh2cGE1YzdXY09JaHljOGxGLTc5U0tmX3VFUG5FUVJZUG00aVd5dkFRZ2NYR0JfN3BNOUd3VUJENGhEeWpuWnIzcHBHWFpDSHFWTHVidXM4MlhXYVF1X3ZpVVp5cDlscTA3WHVYc09rWlA4STVXNnJaVEx2bzdmRHNTQ3VsZ2hhMGNZd2dXdU5Id2xXRU1vZw?oc=5",
+    "date": "2026-12-30T11:52:21.000Z",
+    "summary": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Iranian scientist was assassinated by Israel, Tasnim news agency reports - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEV1RkM3YWN3bExZWHBacWJJdTdleThWaWc3dUlmYUQ2Q0dLaUd5ZVA1clhqeE1iRjF5SjRjb0NCUklZRG1Za0hvV0lrd3VwUjktRllucHFtOFl6dW9EWE12U0RkbGtEX0RoMXZFWEZzTlhpTUwzUmhoanBXTzR5SWQycGJkMzROSmdCVGlmXzF1TWh2cmE0Vi1mN2trS0t1LWVnZHJ2TUppZFlqdGt0dGtxWmpkaFpTRGUtWWtUaWg1Zms?oc=5",
+    "date": "2026-12-30T11:51:31.000Z",
+    "summary": "Iranian scientist was assassinated by Israel, Tasnim news agency reports  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "China's diesel exports to surge in January, gasoline to dip, sources say - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdE03QU5oa00wNzZtWFpGTkFrZnVjWXB0dV9Ca2s4TS1UMFB5Z0RSbGNLZHE1Z1pxX0owNC01ZkVNeTlNZ1BPRUNtOXVWSmFDejByVko1TzdpTzFfME55QXFHX0FEbmZDN1JUdFNCc0h2SHVTOE1SZFh5SEhMSEtJMGRDR0RXcWtHZFdCcHFoUmttbUxtRUxOOUcwY2pyWmVvVGZKWjJ5VkpLMkhEZmtYUm1n?oc=5",
+    "date": "2026-12-30T11:51:24.000Z",
+    "summary": "China's diesel exports to surge in January, gasoline to dip, sources say  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "How Turkey's disposal of its Russian S-400 defence systems can reshape ties with the US - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTE9zS1lzeHgzUk9kNjNjRnAzT0VRNGFDRjlNSWZxcWFtaXBMbkhBTkwxSG9LODRocnF5T1BLWXRFaUxoYkU5LWtvNG1HajJBM1VGSUNGeUMxR2k3U0FOYkxUa2dndzJONFBiTEZDNVNIMmlIdmNpMlpKbkl4RXI0dTZHWEQzQURDRkozYVdwYWF3ZXNKaEJydmNHdFZsekIzX2QxTHFObEc0Nm0zYlVSZWNPVDN0b0NFYWcyV2Nfdms3Q0c3cXNlR2pWazNURHhhX1UyaC1rRFpnUQ?oc=5",
+    "date": "2026-12-30T11:14:25.000Z",
+    "summary": "How Turkey's disposal of its Russian S-400 defence systems can reshape ties with the US  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Ford names new China president to accelerate transformation - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOblZXT3o2MmtmZWQ0UExLWGFlYWxIVjVhcHl4eUlqV3p5Zlp2Y0ItazVHa01TcHU1T3hCRmpLYjloaGpFeUxIbWN1VGM2bG9uVHYyWGhFNk50b2p0RnNxOHdYdGNQS21ZQUtoM1ZuemZfNkZVM1BxdldLeGRUNDlPbFo0SUNRelhTdW5YM3BIU3lZdlVoQzI1bG1xd2x4RDVwYmthSDhMNDdZNHpSMER2eV8wN3BnajZ3YlpUSG9TUQ?oc=5",
+    "date": "2026-12-30T11:10:59.000Z",
+    "summary": "Ford names new China president to accelerate transformation  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Ten people killed in Ukrainian attack on Russia's Kursk region, governor says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+    "date": "2026-12-30T11:10:20.000Z",
+    "summary": "Ten people killed in Ukrainian attack on Russia's Kursk region, governor says  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+    "date": "2026-12-30T11:03:44.000Z",
+    "summary": "Fed minutes to detail debate over inflation, longer-term economic changes  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "FTSE 100 set for best month since August on bank gains - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDFLUXF6eF9sSG5KblIzM0RBWm1Xc1hZd19BQ211bjRVb09fQldBZWRmSm10S3czc3I5c1luM19KMUhGSnVYTVFQSnhWY3VEeU9wd1JrR0w2aEFkMXJKZTJBcklaT3loTW9zcWZzS3ExdUMzQ3A4QzRRYTBhclhQdHhiQklRQjJFVVYyWl9LSV9jZXNUNzZwcW5VeXdjVmNTOHc?oc=5",
+    "date": "2026-12-30T10:58:01.000Z",
+    "summary": "FTSE 100 set for best month since August on bank gains  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "German prosecutors intensify probe into suspected Russia-led arson plot - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHdOMTJnQ204bEt5WTc0XzRGUXRoaV93NjBOckMtMGlwcFcxOTFJWmw1c3lpSjRkejRCamloa3FiRkZ1MzhJbDdwUkZRZWNGZEdTOUZjcldFNkY2WGNWX1dDblYxQTZORE9WVkJJRDFvTDBHSEpZSzJwSW5oRXgtWm9VVlRwblVFSVNFOEM0X2VQZF85cVpDWE5qWFcwaE1KQml1ZjUyYVJ5ejZsckxERGIyaXFEQmxyY05fMlNVSi1DLWxzZVo2WnU4MHBaOW8?oc=5",
+    "date": "2026-12-30T10:52:00.000Z",
+    "summary": "German prosecutors intensify probe into suspected Russia-led arson plot  Reuters"
+  },
+  {
+    "source": "Influencer Marketing Hub",
+    "title": "How to Match Your Creator Strengths to the Right Brand Campaign",
+    "link": "https://influencermarketinghub.com/creator-campaign-fit/",
+    "date": "2026-12-30T10:41:58.000Z",
+    "summary": "Influencer Marketing Hub\nHow to Match Your Creator Strengths to the Right Brand Campaign\n\nConnect your content skills, audience, and campaign results with the brand opportunities you can deliver.\nHow to Match Your Creator Strengths to the Right Brand Campaign\nEllie Davies-Row"
+  },
+  {
+    "source": "Reuters",
+    "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5",
+    "date": "2026-12-30T10:13:20.000Z",
+    "summary": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Delayed IMF programme could undermine Ugandan shilling stability, central bank says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUNfbVphUDg4OEdJaW04QlF0UnBQWjEwdTVpazRfT3A5TnJRcDZUcjFWX3FWTXY5dUVrM3VfQmNDNkpZa3RuQXREM2VoOUU4dUZtNUp5SnRUUld2a1RjOUNiT1RYMmtsTXhvdDhWY1BoNlNuRzFQN1Mxc29CQl9qeTJNczRkMkZfLWl4cTB4c3Iwb2ZxTGpHOUVSV3kwQk9BV3ZBTk9DbnhfRzZmQm9YRTdQNDdOcE5YcHFCRlRDWlZabDA2?oc=5",
+    "date": "2026-12-30T10:00:01.000Z",
+    "summary": "Delayed IMF programme could undermine Ugandan shilling stability, central bank says  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Russia's January oil exports from western ports seen down 10%, sources say - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObDdadlZPcmpMazNsZnFXeEJCcFRaM1dIaDIzTXVZdmcyWEJuYk9VUlBla3VTM0tXdTlxbzAtbzBVRWVial9uWFlWNUNoODc2SWRmY1ZXWW94Ni1tczZmc19vQjAzVVNCZVJDcFRFaUg3RTFMcjFfN2tKdXdMbHNJUHhoTGR2TC1TNHFuMXBBeERKRzVMaXp3ajlDYVU2MjNNbzZwa0ZwMFVHbVNZN0t1OWpBcWt1d0R5V2c?oc=5",
+    "date": "2026-12-30T09:43:43.000Z",
+    "summary": "Russia's January oil exports from western ports seen down 10%, sources say  Reuters"
+  },
+  {
+    "source": "EY",
+    "title": "CBS-BMC-Technology Enablement-Associate-UAT tester Job Details - EY careers",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTQ5aWJBTjczNmJjX0NxTHB1a09DdV8tTjE2aUxxX0IyVGRaTF85MnBRU241ZWdLbExXSXNZdm5zN0R3SkwxS3lTaWdiTk9vZEprajVkNVZDTmZzajV0Szl4czdqREY5Y3NOcHFBNEhPSlRGSWJYWGx5aFAyd2J3THYta09xejVpa2wtMWRZU0EzNXRkM0dmVVMzZ2NRSUwyaFNYVlRGMDZJS0RJZGM3NENHRQ?oc=5",
+    "date": "2026-12-30T09:20:21.000Z",
+    "summary": "CBS-BMC-Technology Enablement-Associate-UAT tester Job Details  EY careers"
+  },
+  {
+    "source": "Reuters",
+    "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
+    "date": "2026-12-30T08:38:28.000Z",
+    "summary": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "UK house prices post first annual decline since 2024, Nationwide reports - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGM4RWVRQ0pYSlJXNmRvQ05STDNyVFlZaXhZLVF0enhablI5RGpINHVGc3ZxMUdCZjI1OWY3MUFRdldkdUYtTXVVZTN3OFczajctcVZfUGhieFBjS2ptVHNRemdQUmVkTUpnZnplbElLdXNmZGxaRXQ3RTRYRG10dERFQ0EtMkJtQjBSS1B3YjRfb0JVN1RweTVLZF9xdzFiR2tmM1J6NDlyUEVzRXcw?oc=5",
+    "date": "2026-12-30T08:22:47.000Z",
+    "summary": "UK house prices post first annual decline since 2024, Nationwide reports  Reuters"
+  },
+  {
+    "source": "Reuters",
     "title": "Indian state oil refiners shift bulk of dollar purchases back to open market, sources say - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjY5WXdQaExjOEg3ZV8yOF9acFZmRm5mUUJHbkhmcGpHRGtRRTBBWVhOMzhEQ2pOanRaRkVnQlZBRU5JRVR3d212RkxwWmJYTGN6RTltdU9GR0dvM3BpaDh2SWVQTGdBblFidndtVUNDWXdZQUNjUXV3YkliM3RQdHRBbEhIZ0lTbU5ycEp0ZlMwVUYycDI2ZGhYNkRRd3BFNUpXME9BbUlJc214Y3BrV0U4aThHVDFXalV2alA3dTAtNEpnWFNjSGNn?oc=5",
     "date": "2026-12-30T08:21:12.000Z",
     "summary": "Indian state oil refiners shift bulk of dollar purchases back to open market, sources say  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Kia to recall about 93,000 US vehicles over instrument panel display failure - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0RBUU5pakFENm5pOHlPakY1WTExbjl5aFpTUU5Hd1BvLThWTW9OeFcyNU50SUtISzYzdWdYS1VER05wVmtTeUhsR1NDcjAwUERRVllkamM4UVJ6Yk40ejNIOVhjT243V1dYRmxPUW45OS1GV0JEQjZ6YTZhd3VwR2xPVmhYZXZwU2J6aUhOSDZKQm9JVU1uOHdIR3RQZ21PLXFPTENGY3FHU19kWEJvNFRCN2cyaGJORFFoY1VoTkxvM1E?oc=5",
+    "date": "2026-12-30T08:17:46.000Z",
+    "summary": "Kia to recall about 93,000 US vehicles over instrument panel display failure  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Singapore banks pledge compensation for losses from cyberattacks - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYklwaWxHUVphY3k2MWZqMFRQekRVQ2dUSmlKUG40Z3UzT0xERGc5bW44R1hJZ05LQ0dIdEdqSUNUNnBlYkFpaEx6aGhHNDlPVl9ZNW1FZmNCOHF5THM4bnFpcTQ3ejJHejNlTWdRMXhNbWNqUkY5c2lNZ25IczQyX2hXMzRTejRNSExEWEU0bzRSN0NyNzNmbUNPRG41aUp2U1ZWU3dpdXpTNU5XdU5HWQ?oc=5",
+    "date": "2026-12-30T08:17:20.000Z",
+    "summary": "Singapore banks pledge compensation for losses from cyberattacks  Reuters"
   },
   {
     "source": "Reuters",
@@ -26,6 +229,20 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
     "date": "2026-12-30T06:11:32.000Z",
     "summary": "Gold ticks up from more than one-month low ahead of Fed minutes  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "India's Vedanta group targets $50 billion revenue, $20 billion profit over next two years - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSE45VDl5UTc2UXNGQnNTcWRuLXhNbXJqSDZTZHNzWnMwRUhmU1ByWWltMXpxMEsxRVdLb0E2QTR0alRUQTM2R1FmUFJwdm1lenZiaTVHRzV2ekRWOFZZd25TczhET1VrRkRwMGV0MVZzN1A2VG9DNksxRDBORFFTNzRDQmRPUmdTdlZhMVFxdkNkRTE0Q1hIejJaU3V3UWJwMXFBcDJqazlXQlpqRXdxVnpGWkU2MldrSWg0azdadWx5ODdLUHc?oc=5",
+    "date": "2026-12-30T05:23:35.000Z",
+    "summary": "India's Vedanta group targets $50 billion revenue, $20 billion profit over next two years  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "China's factory sector expected to extend declines in December: Reuters poll - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzEtbEFzS0tydlQ1ZkZKMzhWMkJOb0hSWnItX0psQV9oYTlJbm9sYW4wekpXeVV0dkRmU1ZpbUdxM1ZMUWpqaWlLOW1fLWhBVEljVkVrUlp5bUV4dWRtd2dGR1B3TWhyeEIyazVyaHROZURwSFlVVThSc0E3eHI0aXhGa3lJOVZMdER5YUM5QWNFWGZQNmxrU2JOakpHbUJNTDdTeHY3aw?oc=5",
+    "date": "2026-12-30T04:59:15.000Z",
+    "summary": "China's factory sector expected to extend declines in December: Reuters poll  Reuters"
   },
   {
     "source": "Reuters",
@@ -75,6 +292,13 @@
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUkzSjFkaFZGV1NzSGFReFJBU29walg2dGFlTk5SNnVTX3F4Mk02NDBnUnRlZjVvQWYxQlN0ZGRQQXNhSU95UW5RajdYZFNIX29pQ1VmUW9FMzdUOFFTVHlDRWdBSmloc1lxb2hxdnJlYm9KOEF2MWRVRnZwcGVQdUxiQkswd1QyZklEX0RNUXB3YjhPcW0xV1dqTk5Td2lqR3NvYjl1TU5TdFdpanQwZVJNeVJpQVk?oc=5",
     "date": "2026-12-29T23:20:52.000Z",
     "summary": "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport  Reuters"
+  },
+  {
+    "source": "EY",
+    "title": "Responsible adoption of artificial intelligence: Practical industry insights - EY",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNUVPMEFOQm9POFQwR0dSTXYxd1hwWDRubUd6b1JQRnpMd2lKSzRrMWhmUktiaUNMTU1QTVR3dDdOU3RoUE91VWROWHpQcWVFcld4eFNodF9JNU03a3QwYWlhalREb0p1YURxcTVhRHh5cklUa1Z0TEJ1NWxJbnI1RlRheC1EMmJGelYtckRxU0ZRdmJvYkhQZmtOR21pb002MDhaWFhseE04UTRQSkpmU0stQnFZYUt5LXhtYjJZLTBMS01ZTkE?oc=5",
+    "date": "2026-12-29T23:16:02.000Z",
+    "summary": "Responsible adoption of artificial intelligence: Practical industry insights  EY"
   },
   {
     "source": "Reuters",
@@ -145,6 +369,13 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGJoUjZaQk5welM5N2F5UWpvWEdxZlFSRG5NbFI0dGpyOGZ1SmhGUmctbmxzcGN0ZTU0SjJ6bmFhbU5NQVlWazZyS3lYQkNvaHBrWGg2Y1YybE16MTZhaDFHUURROUpmcnhzY2E3RDhjU1pucUI4aDVROGRkNW5oWjFXNTBSMEFxRGtEOFY1ZTVhRmFpT3kzZjhwTlhwWURYVlpzSFJfQjBxTW5BdjAxbGJIaG5sbEwwWHRya0ItMA?oc=5",
     "date": "2026-12-29T18:06:10.000Z",
     "summary": "Nigeria opposition ADC appeals ruling threatening Atiku's presidential bid  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "France loses bird flu-free status with new farm outbreak - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNekxQOWgxeWtkak4wc1ZBNXV0eXh2V1hBOUYzS0FlN2dwVVpwa051S19kUjhaOU9kRnE5QzZmbU9uMmZkVW93c0VFNHV4SXZiSFRWWEUtU3ZCbU9CX3ZFVl9TQ0NJZWRjekVpZVNLcDdWRk5vc1dtNGUyWVF0a0szZ1ZJV2J0SmlsZXFlMHd3amR0SFdGR0xuMlNGNk5hMEtUYmp1UWZZek1JMEsydWtObVdqd25WZFFXMFFOVU0ycmlGdlI0R0g4?oc=5",
+    "date": "2026-12-29T17:51:58.000Z",
+    "summary": "France loses bird flu-free status with new farm outbreak  Reuters"
   },
   {
     "source": "Reuters",
@@ -229,6 +460,13 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
     "date": "2026-12-29T14:44:32.000Z",
     "summary": "Dollar slips in thin trading as Fed minutes loom  Reuters"
+  },
+  {
+    "source": "Reuters",
+    "title": "Senior Russian defence official has jail term extended after new corruption conviction - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTnR2NjdhbmZ4ZTRxTkhlVXd3aGxwdU9NX20xZkVsTWxnc2NFMmFtZG05SnhuQ3U2VnJSd1pKeExRMDJ5dmFvclAyQ0cxS2ttZ0NNMWNzYzF2Zk1XdDh6bmNTRGJ0SklyTFVjZFZPTFBMXzVDdHNVR2JHQkRSQkVjMERoUjVWV01tVnBGRjBXY1JHaFpzXzRXM2Iyc1RtV0ZIWnItV2dzeUtPVDBHd201T1F2NzVVUzlu?oc=5",
+    "date": "2026-12-29T14:21:06.000Z",
+    "summary": "Senior Russian defence official has jail term extended after new corruption conviction  Reuters"
   },
   {
     "source": "Reuters",
@@ -3134,6 +3372,13 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTWtuNGluNmZEanZFekVDeXBqS2JzSmJMQ1YtT0V4Tk1YVkw1YVlJT0ZYU2VlcXdDdEphQVV5TEV5eU5ITWx1VWpJSUFwclh2eHdHM1BQT2tfVklpM1hDSVRzSkJHemx3dVljUUlZUXduUzlwcVZWdXNIVjEyOTdZU0JoNzF6RzVBTTNKVExLM254T3pyR1A3ZGlQN0Fqa081R3lGbkU4Zm9Fd3J5Xzh2dlJ3?oc=5",
     "date": "2026-12-21T16:12:45.000Z",
     "summary": "Putin praise for giant Arctic gasfield once slated for exports to China  Reuters"
+  },
+  {
+    "source": "Influencer Marketing Hub",
+    "title": "How Creators Can Evaluate Co Creation Programs Before Joining",
+    "link": "https://influencermarketinghub.com/creator-co-creation-programs/",
+    "date": "2026-12-21T16:03:57.000Z",
+    "summary": "Influencer Marketing Hub\nHow Creators Can Evaluate Co Creation Programs Before Joining\n\nKnow what you can influence, what you need to contribute, and how to judge the support behind a creator program.\nHow Creators Can Evaluate Co Creation Programs Before Joining\nInfluencer Market"
   },
   {
     "source": "Reuters",
